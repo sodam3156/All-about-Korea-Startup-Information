@@ -7,13 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-11-28 (KST)_
+_자동 갱신: 2026-11-29 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-11-28 | [2027 지역 창업 솔버톤 대회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179848) | 주식회사 유디임팩트 | K-Startup 사업공고 |
 | 2026-11-29 | [취약분야 상시 컨설팅 11월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179514) | 강동구 청년해냄센터 | K-Startup 사업공고 |
 | 2026-11-29 | [모두의 창업 등 정부지원사업 완벽 대비! 「1:1 창업 멘토링」 참가자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179797) | 강남구여성능력개발센터 | K-Startup 사업공고 |
 | 2026-11-29 | [2026년 한국외대 창업보육센터 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179877) | 한국외국어대학교 연구산학협력단 | K-Startup 사업공고 |
@@ -33,11 +32,14 @@ _자동 갱신: 2026-11-28 (KST)_
 | 2026-11-30 | [2027년도 &apos;맞춤형 해외 저작권 바우처 지원&apos; 사업 수행기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179722) | 한국저작권보호원장 | K-Startup 사업공고 |
 | 2026-11-30 | [2026년 한라대학교 창업보육센터 11월 신규입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179761) | 한라대학교 창업보육센터 | K-Startup 사업공고 |
 | 2026-11-30 | [2026년 특허출원·등록 비용 바우처 지원사업 17차(하반기 10차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179777) | (사)한국중소기업발전협회 | K-Startup 사업공고 |
+| 2026-11-30 | [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 11월 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179767) | 주식회사 다임 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
+| 2026-11-29 | [[리포트+] K-뷰티 수출 판을 바꾼 신생 기업들…10년 새 달라진 글로벌 성공 공식](https://www.venturesquare.net/1132322/) | 벤처스퀘어 |
+| 2026-11-29 | [매일 고르던 점심, 동네 식당을 하나의 식단표로…최희준 고시락 대표가 바꾸는 ‘한 끼’](https://www.venturesquare.net/1124024/) | 벤처스퀘어 |
 | 2026-11-28 | [허슬러즈, ‘산리오캐릭터즈 드림 트래블’ 대규모 업데이트](https://www.venturesquare.net/1132291/) | 벤처스퀘어 |
 | 2026-11-28 | [[김지현의 Scale-Up Note] 스타트업의 대들보는 CEO 하나뿐이어야 하는가](https://www.venturesquare.net/1132298/) | 벤처스퀘어 |
 | 2026-11-28 | [비대면진료 제도화 앞두고 스타트업 우려 확산…중기부, 의료법 하위규정 해법 찾기 나서](https://www.venturesquare.net/1132330/) | 벤처스퀘어 |
@@ -46,8 +48,6 @@ _자동 갱신: 2026-11-28 (KST)_
 | 2026-11-26 | [블루포인트, 핵융합 기술의 산업화 가능성 찾는다…‘퓨전 빌더스’ 첫 개최](https://www.venturesquare.net/1132013/) | 벤처스퀘어 |
 | 2026-11-26 | [아이브이웍스, 6G·위성통신 핵심 반도체 소재 기술 고도화…글로벌 팁스 50억원 확보](https://www.venturesquare.net/1132028/) | 벤처스퀘어 |
 | 2026-11-26 | [클라썸, 여러 AI 에이전트가 협업해 하나의 답변 제공…딥테크 팁스 선정](https://www.venturesquare.net/1132035/) | 벤처스퀘어 |
-| 2026-11-26 | [토니모리, 육아휴직부터 업무분담 장려금까지…일·생활 균형을 기업 경쟁력으로](https://www.venturesquare.net/1132040/) | 벤처스퀘어 |
-| 2026-11-26 | [뉴플로이, 외부 서버 없이 PC에서 문서 처리…온디바이스 AI 다국어 기능 확대](https://www.venturesquare.net/1132038/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
