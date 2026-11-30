@@ -7,47 +7,47 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-11-29 (KST)_
+_자동 갱신: 2026-12-01 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-11-29 | [취약분야 상시 컨설팅 11월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179514) | 강동구 청년해냄센터 | K-Startup 사업공고 |
-| 2026-11-29 | [모두의 창업 등 정부지원사업 완벽 대비! 「1:1 창업 멘토링」 참가자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179797) | 강남구여성능력개발센터 | K-Startup 사업공고 |
-| 2026-11-29 | [2026년 한국외대 창업보육센터 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179877) | 한국외국어대학교 연구산학협력단 | K-Startup 사업공고 |
-| 2026-11-30 | [2026년 컴퍼니빌더형 기술·경영 컨설팅 지원사업 TechBiz Venture Clinic](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179024) | 주식회사 단국대학교 기술지주회사, 씨엔티테크, 충남산학융합원 | K-Startup 사업공고 |
-| 2026-11-30 | [2026년 서대문구 청년창업기업 및 사회연대경제기업 수시 전문상담 경영컨설팅 신청 기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179184) | 서대문구청장 | K-Startup 사업공고 |
-| 2026-11-30 | [2026년 창업-Bus 프로그램「강원브릿지 화요IR」 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179386) | (재)강원창조경제혁신센터 | K-Startup 사업공고 |
-| 2026-11-30 | [2026년 중소기업 수출 부대비용 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179417) | 한국고용정보원 | K-Startup 사업공고 |
-| 2026-11-30 | [해외진출 기업 대상 AI 통역 서비스 「아네스노트」미팅 통역 이용권 지원 (11월)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179617) | 주식회사 팀제로코드 | K-Startup 사업공고 |
-| 2026-11-30 | [2026년 11월 초기 창업기업 대상 벤처기업 인증 행정자문&전략 수립 기업모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179655) | 박준범행정사사무소 | K-Startup 사업공고 |
-| 2026-11-30 | [「벤처·이노비즈·메인비즈 스케일업 밋업」 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179647) | (주)엠비즈플래닛 산하 혁신기술경영인증지원센터 | K-Startup 사업공고 |
-| 2026-11-30 | [[은행연합회] 청년 소상공인 컨설팅 지원 사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179630) | 한국생산성본부 | K-Startup 사업공고 |
-| 2026-11-30 | [2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179663) | (주)엠비즈플래닛 산하 혁신기술경영인증지원센터 | K-Startup 사업공고 |
-| 2026-11-30 | [[우리금융그룹 지정기탁사업] 청년사업가 도약기반 지원사업 &apos;우리새희망가게&apos; 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179659) | 드림메이커스 사회적협동조합 | K-Startup 사업공고 |
-| 2026-11-30 | [[무료 세미나] 글로벌 진출 초기 챙겨야 할 GEO 전략](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179711) | 토스페이먼츠 | K-Startup 사업공고 |
-| 2026-11-30 | [[부산대학교병원]「의료·헬스케어 스타트업 인큐베이터 사업」입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179696) | 부산대학교병원장 | K-Startup 사업공고 |
-| 2026-11-30 | [출연연, 대학 연구소기업 Business Development 프로그램 참여 예비창업자 모집 (11월)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179694) | 연구개발특구진흥재단 | K-Startup 사업공고 |
-| 2026-11-30 | [2027년도 &apos;맞춤형 해외 저작권 바우처 지원&apos; 사업 수행기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179722) | 한국저작권보호원장 | K-Startup 사업공고 |
-| 2026-11-30 | [2026년 한라대학교 창업보육센터 11월 신규입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179761) | 한라대학교 창업보육센터 | K-Startup 사업공고 |
-| 2026-11-30 | [2026년 특허출원·등록 비용 바우처 지원사업 17차(하반기 10차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179777) | (사)한국중소기업발전협회 | K-Startup 사업공고 |
-| 2026-11-30 | [2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 11월 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179767) | 주식회사 다임 | K-Startup 사업공고 |
+| 2026-12-01 | [서부 경기문화창조허브 공간입주 18기 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179856) | 경기콘텐츠진흥원 | K-Startup 사업공고 |
+| 2026-12-01 | [[ART-AI ACADEMY] AI 숏폼 워크숍](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179849) | 마포청년창업취업지원센터 나루 | K-Startup 사업공고 |
+| 2026-12-01 | [[한양대학교] AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179899) | 한양대학교 창업지원단 | K-Startup 사업공고 |
+| 2026-12-02 | [2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179684) | 사단법인 한국스타트업육성협회 | K-Startup 사업공고 |
+| 2026-12-02 | [2026년 위치정보 보호조치 교육 (8차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179830) | (주)아이전스 | K-Startup 사업공고 |
+| 2026-12-02 | [2026 첨단산업 스케일업 AX·PoC 지원 성과공유회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179854) | 경기창조경제혁신센터 | K-Startup 사업공고 |
+| 2026-12-02 | [[연세대학교·이화여자대학교·건국대학교] 2026 AI × 바이오 융합기술 파트너링데이 개최](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179842) | (주)시공아이피씨 | K-Startup 사업공고 |
+| 2026-12-02 | [서울디자인런 2026 - 돈 없이도 줄 세우는 브랜드의 비밀](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179886) | (주)오픈놀 | K-Startup 사업공고 |
+| 2026-12-02 | [「2026년 제4회 부기테크 투자쇼 」일반 참가자(참관객) 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179883) | 부산기술창업투자원 | K-Startup 사업공고 |
+| 2026-12-02 | [「제3회 K-ROBOTICS STARTUP CUP」 GRAND FINAL 참가 신청(~12/3 목)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179874) | (주)아이피에스벤처스 | K-Startup 사업공고 |
+| 2026-12-02 | [2026 서울창업허브 공덕 12월 허브아워 - 투자, 유통, 브랜드](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179873) | (재)서울경제진흥원 | K-Startup 사업공고 |
+| 2026-12-02 | [2026년 시흥 R-AI-S-E 워케이션 참가자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904) | 조슈아파트너스(주) | K-Startup 사업공고 |
+| 2026-12-02 | [2026년 보건의료 빅데이터 미래포럼](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179857) | 건강보험심사평가원 | K-Startup 사업공고 |
+| 2026-12-02 | [2026 세종창업페스티벌 11. 30(월)~12. 2(수) / 정부세컨벤션센터](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10658&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
+| 2026-12-03 | [VC밋업 : 4인의 심사역과 함께하는 테이블토크](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179756) | 관악구청 | K-Startup 사업공고 |
+| 2026-12-03 | ['2026 Shinhan Future's Lab Demo Day' 참관 기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179837) | 신한퓨처스랩 | K-Startup 사업공고 |
+| 2026-12-03 | [[창업행사] IR 피칭·피치덱 완성, 1:1 피치덱 밀착 멘토링까지 한 번에!!!](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179871) | 마포청년창업취업지원센터 나루 | K-Startup 사업공고 |
+| 2026-12-03 | [클리마 살롱 : 오피스아워(Officehour)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179864) | 블루포인트파트너스 | K-Startup 사업공고 |
+| 2026-12-03 | [2026년 광교 바이오허브 랩 스테이션 참여기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179840) | 경기도경제과학진흥원 | K-Startup 사업공고 |
+| 2026-12-03 | [한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 3일까지)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179879) | 한국항공대학교 창업보육센터 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-11-29 | [[리포트+] K-뷰티 수출 판을 바꾼 신생 기업들…10년 새 달라진 글로벌 성공 공식](https://www.venturesquare.net/1132322/) | 벤처스퀘어 |
-| 2026-11-29 | [매일 고르던 점심, 동네 식당을 하나의 식단표로…최희준 고시락 대표가 바꾸는 ‘한 끼’](https://www.venturesquare.net/1124024/) | 벤처스퀘어 |
-| 2026-11-28 | [허슬러즈, ‘산리오캐릭터즈 드림 트래블’ 대규모 업데이트](https://www.venturesquare.net/1132291/) | 벤처스퀘어 |
-| 2026-11-28 | [[김지현의 Scale-Up Note] 스타트업의 대들보는 CEO 하나뿐이어야 하는가](https://www.venturesquare.net/1132298/) | 벤처스퀘어 |
-| 2026-11-28 | [비대면진료 제도화 앞두고 스타트업 우려 확산…중기부, 의료법 하위규정 해법 찾기 나서](https://www.venturesquare.net/1132330/) | 벤처스퀘어 |
-| 2026-11-26 | [컬리, 온라인 미식 큐레이션을 오프라인으로…184개 브랜드와 ‘컬리푸드페스타 2026’ 개최](https://www.venturesquare.net/1132007/) | 벤처스퀘어 |
-| 2026-11-26 | [나눔비타민, 복지 혜택의 지급에서 실제 이용까지…위치정보 기반 복지 서비스로 KISA 원장상 수상](https://www.venturesquare.net/1132010/) | 벤처스퀘어 |
-| 2026-11-26 | [블루포인트, 핵융합 기술의 산업화 가능성 찾는다…‘퓨전 빌더스’ 첫 개최](https://www.venturesquare.net/1132013/) | 벤처스퀘어 |
-| 2026-11-26 | [아이브이웍스, 6G·위성통신 핵심 반도체 소재 기술 고도화…글로벌 팁스 50억원 확보](https://www.venturesquare.net/1132028/) | 벤처스퀘어 |
-| 2026-11-26 | [클라썸, 여러 AI 에이전트가 협업해 하나의 답변 제공…딥테크 팁스 선정](https://www.venturesquare.net/1132035/) | 벤처스퀘어 |
+| 2026-11-30 | [[VS 현장] 성과 공유부터 비즈니스 네트워킹·사회공헌까지…SBA가 기업의 ‘다음 성장’을 돕는 법](https://www.venturesquare.net/1132282/) | 벤처스퀘어 |
+| 2026-11-30 | [워터베이션, ‘큐에어워셔’ 국내·글로벌 공식몰 오픈…시장 확대 본격화](https://www.venturesquare.net/1132479/) | 벤처스퀘어 |
+| 2026-11-30 | [세종창조경제혁신센터, 스타트업 11개사 후속투자 연결…창업BuS 파이널 IR 연다](https://www.venturesquare.net/1132487/) | 벤처스퀘어 |
+| 2026-11-30 | [엑스와이지, 무신사 앱 혜택을 로봇 카페로…서울숲점에 ‘바리스브루’ 2호 공급](https://www.venturesquare.net/1132496/) | 벤처스퀘어 |
+| 2026-11-30 | [캐치테이블, 11월부터 달아오른 연말 외식 시장…12월 방문 예약 역대 최대 기록](https://www.venturesquare.net/1132497/) | 벤처스퀘어 |
+| 2026-11-30 | [DHP, 디지털 헬스케어 초기기업 11곳 육성…투자유치 27억원으로 목표치 9배 달성](https://www.venturesquare.net/1132505/) | 벤처스퀘어 |
+| 2026-11-30 | [제주창조경제혁신센터, 4년간 77건 실증 매칭…제주를 스타트업의 기술 검증 무대로](https://www.venturesquare.net/1132508/) | 벤처스퀘어 |
+| 2026-11-30 | [팝마트, 아이브 캐릭터 ‘미니브’를 패션 아이템으로…K팝 IP 협업 다각화](https://www.venturesquare.net/1132525/) | 벤처스퀘어 |
+| 2026-11-30 | [보이스루, 크리에이터에게 AI 매니저를…채널 운영부터 콘텐츠 기획까지 맡는 ‘포스트림 AI 에이전트’ 출시](https://www.venturesquare.net/1132534/) | 벤처스퀘어 |
+| 2026-11-30 | [루센트블록, 조각투자 거래소 ‘2개사 제한’ 규제심사 요청…인가정책 적법성 쟁점으로](https://www.venturesquare.net/1132520/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
