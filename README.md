@@ -7,15 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-01 (KST)_
+_자동 갱신: 2026-12-02 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-01 | [서부 경기문화창조허브 공간입주 18기 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179856) | 경기콘텐츠진흥원 | K-Startup 사업공고 |
-| 2026-12-01 | [[ART-AI ACADEMY] AI 숏폼 워크숍](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179849) | 마포청년창업취업지원센터 나루 | K-Startup 사업공고 |
-| 2026-12-01 | [[한양대학교] AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179899) | 한양대학교 창업지원단 | K-Startup 사업공고 |
 | 2026-12-02 | [2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179684) | 사단법인 한국스타트업육성협회 | K-Startup 사업공고 |
 | 2026-12-02 | [2026년 위치정보 보호조치 교육 (8차)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179830) | (주)아이전스 | K-Startup 사업공고 |
 | 2026-12-02 | [2026 첨단산업 스케일업 AX·PoC 지원 성과공유회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179854) | 경기창조경제혁신센터 | K-Startup 사업공고 |
@@ -33,21 +30,24 @@ _자동 갱신: 2026-12-01 (KST)_
 | 2026-12-03 | [클리마 살롱 : 오피스아워(Officehour)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179864) | 블루포인트파트너스 | K-Startup 사업공고 |
 | 2026-12-03 | [2026년 광교 바이오허브 랩 스테이션 참여기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179840) | 경기도경제과학진흥원 | K-Startup 사업공고 |
 | 2026-12-03 | [한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 3일까지)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179879) | 한국항공대학교 창업보육센터 | K-Startup 사업공고 |
+| 2026-12-03 | [스담스담 13회차 참석자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179880) | 경기도경제과학진흥원 | K-Startup 사업공고 |
+| 2026-12-04 | [2027년 1인 창조기업 지원센터 상반기 신규 입주기업 1차 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179748) | (재)인천테크노파크 | K-Startup 사업공고 |
+| 2026-12-04 | [2027년 G-Space 입주기업 발굴·육성사업 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179799) | (재)경남창조경제혁신센터 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-11-30 | [[VS 현장] 성과 공유부터 비즈니스 네트워킹·사회공헌까지…SBA가 기업의 ‘다음 성장’을 돕는 법](https://www.venturesquare.net/1132282/) | 벤처스퀘어 |
-| 2026-11-30 | [워터베이션, ‘큐에어워셔’ 국내·글로벌 공식몰 오픈…시장 확대 본격화](https://www.venturesquare.net/1132479/) | 벤처스퀘어 |
-| 2026-11-30 | [세종창조경제혁신센터, 스타트업 11개사 후속투자 연결…창업BuS 파이널 IR 연다](https://www.venturesquare.net/1132487/) | 벤처스퀘어 |
-| 2026-11-30 | [엑스와이지, 무신사 앱 혜택을 로봇 카페로…서울숲점에 ‘바리스브루’ 2호 공급](https://www.venturesquare.net/1132496/) | 벤처스퀘어 |
-| 2026-11-30 | [캐치테이블, 11월부터 달아오른 연말 외식 시장…12월 방문 예약 역대 최대 기록](https://www.venturesquare.net/1132497/) | 벤처스퀘어 |
-| 2026-11-30 | [DHP, 디지털 헬스케어 초기기업 11곳 육성…투자유치 27억원으로 목표치 9배 달성](https://www.venturesquare.net/1132505/) | 벤처스퀘어 |
-| 2026-11-30 | [제주창조경제혁신센터, 4년간 77건 실증 매칭…제주를 스타트업의 기술 검증 무대로](https://www.venturesquare.net/1132508/) | 벤처스퀘어 |
-| 2026-11-30 | [팝마트, 아이브 캐릭터 ‘미니브’를 패션 아이템으로…K팝 IP 협업 다각화](https://www.venturesquare.net/1132525/) | 벤처스퀘어 |
-| 2026-11-30 | [보이스루, 크리에이터에게 AI 매니저를…채널 운영부터 콘텐츠 기획까지 맡는 ‘포스트림 AI 에이전트’ 출시](https://www.venturesquare.net/1132534/) | 벤처스퀘어 |
-| 2026-11-30 | [루센트블록, 조각투자 거래소 ‘2개사 제한’ 규제심사 요청…인가정책 적법성 쟁점으로](https://www.venturesquare.net/1132520/) | 벤처스퀘어 |
+| 2026-12-01 | [마이허브, 의료 AI 도입기관 2000곳 육박…RSNA 2026서 운영·관리 플랫폼 공개한다](https://www.venturesquare.net/1133019/) | 벤처스퀘어 |
+| 2026-12-01 | [법무법인 임팩터스, “미국 진출, 법인 설립보다 사업 구조 설계가 먼저”…스트라이프·페이오니아와 실무 전략 공유](https://www.venturesquare.net/1133031/) | 벤처스퀘어 |
+| 2026-12-01 | [아키스케치, 인테리어 고객 상담부터 계약까지 AI로 연결…12월 8일 실무 세미나](https://www.venturesquare.net/1133042/) | 벤처스퀘어 |
+| 2026-12-01 | [인핸스, 수주 걸리던 재고 분석 하루로 단축…MS 글로벌 고객사례 등재](https://www.venturesquare.net/1133050/) | 벤처스퀘어 |
+| 2026-12-01 | [허드슨에이아이, AI 더빙으로 콘텐츠 해외 유통 장벽 낮춘다…싱가포르 ATF 참가](https://www.venturesquare.net/1133052/) | 벤처스퀘어 |
+| 2026-12-01 | [더인벤션랩, 기술과 라이프스타일에 동시 투자…‘엣지업 크리에이터스 4기’ 6개사 선발](https://www.venturesquare.net/1133058/) | 벤처스퀘어 |
+| 2026-12-01 | [더브이씨, 11월 스타트업 투자 3827억원 ‘올해 최저’…딥테크 메가딜 공백 속 K컬처·의료 AI 선전](https://www.venturesquare.net/1133070/) | 벤처스퀘어 |
+| 2026-12-01 | [프라이머, ‘무엇을 만들까’보다 ‘누구의 문제를 풀까’…배치 30기·크리에이터 3기 모집](https://www.venturesquare.net/1133073/) | 벤처스퀘어 |
+| 2026-12-01 | [제이앤피메디파트너스, 의사과학자 연구팀 5곳 기술사업화 챌린지 최종 본선 진출](https://www.venturesquare.net/1133084/) | 벤처스퀘어 |
+| 2026-12-01 | [누비랩, 푸드스캐너로 쌓은 AI 경험 로봇에 접목…교육·돌봄 시장 진출](https://www.venturesquare.net/1133096/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
