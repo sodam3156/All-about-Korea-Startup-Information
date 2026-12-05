@@ -7,20 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-04 (KST)_
+_자동 갱신: 2026-12-05 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-04 | [2027년 1인 창조기업 지원센터 상반기 신규 입주기업 1차 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179748) | (재)인천테크노파크 | K-Startup 사업공고 |
-| 2026-12-04 | [2027년 G-Space 입주기업 발굴·육성사업 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179799) | (재)경남창조경제혁신센터 | K-Startup 사업공고 |
-| 2026-12-04 | [2027년 상반기 경기도여성창업보육센터 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179839) | 경기도일자리재단 남부사업본부장 | K-Startup 사업공고 |
-| 2026-12-04 | [[LH한국토지주택공사] 판교제2테크노밸리 기업성장센터(F2블록) 산업시설(임대) 입점기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179783) | 한국토지주택공사 | K-Startup 사업공고 |
-| 2026-12-04 | [공공임대주택 상가 활용 청년창업공간 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179773) | 전남광주통합특별시 북구청장 | K-Startup 사업공고 |
-| 2026-12-04 | [2026년 여성창업 change-up 피칭 대회 참가자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179862) | 달구벌여성인력개발센터 | K-Startup 사업공고 |
-| 2026-12-04 | [AMCHAM-SBA K-Beauty Forum 2026 참가기업 모집(무료)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179844) | 서울경제진흥원 | K-Startup 사업공고 |
-| 2026-12-04 | [2026년 초기창업패키지 로켓십 IR 경진대회 참가기업 모집 (4회차: 자율 분야)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179841) | 씨엔티테크(주) | K-Startup 사업공고 |
 | 2026-12-06 | [경기창업혁신공간(동부권역_하남) 2026년 11월 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179758) | 경기도경제과학진흥원 | K-Startup 사업공고 |
 | 2026-12-06 | [[우리금융그룹] 디노랩 서울8기/경남4기/부산3기 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179796) | 우리금융지주 | K-Startup 사업공고 |
 | 2026-12-06 | [2026년 12월 KICXUP 서울 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179852) | 한국산업단지공단,씨엔티테크 | K-Startup 사업공고 |
@@ -33,21 +25,29 @@ _자동 갱신: 2026-12-04 (KST)_
 | 2026-12-07 | [2027 서귀포시 STARTUPBAY 입주기업 9기 모집(~12/07)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179826) | 서귀포시 스타트업베이 | K-Startup 사업공고 |
 | 2026-12-07 | [스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914) | 창업진흥원 원스톱지원 | K-Startup 사업공고 |
 | 2026-12-07 | [여주(인천)휴게소 청년창업매장 입점자 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179909) | 한국도로공사 | K-Startup 사업공고 |
+| 2026-12-07 | [dcamp startup OI #지역실증 현장 청중 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179898) | 재단법인 은행권청년창업재단 | K-Startup 사업공고 |
+| 2026-12-07 | [『춘천시 1인 창조기업 지원센터 입주기업 모집 』공고 (11월)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179897) | 춘천시1인창조기업지원센터 | K-Startup 사업공고 |
+| 2026-12-08 | [2026년 5차 국립공주대학교 창업보육센터 입주기업 모집 2차 연장공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179819) | 국립공주대학교 산학협력 | K-Startup 사업공고 |
+| 2026-12-08 | [2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179906) | 광운대학교 산학협력단 | K-Startup 사업공고 |
+| 2026-12-08 | [[행사] 취·창업 통합 네트워킹 행사 「2026 나루 Chat」](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179924) | 마포청년창업취업지원센터 나루 | K-Startup 사업공고 |
+| 2026-12-08 | [1인기업 & 예비·초기창업자 환영! 강동50+센터 공유사무실 입주자 모집(~26.12.8.(화))](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179936) | 강동50플러스센터 | K-Startup 사업공고 |
+| 2026-12-09 | [<2026년 제조공정 마스터 클래스> 프로그램 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179806) | 충북Pro메이커센터 | K-Startup 사업공고 |
+| 2026-12-09 | [2026년 달구벌여성창업보육센터 6차 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179884) | 달구벌여성인력개발센터 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-03 | [초고령사회 주거·돌봄 공급 해법 찾는다…한국시니어하우징협회 공식 출범](https://www.venturesquare.net/1133943/) | 벤처스퀘어 |
-| 2026-12-03 | [KOSA, AI·SW 기업의 해외 사업화 경험 공유…UAE 자율주행부터 태국 게임 결제까지](https://www.venturesquare.net/1133946/) | 벤처스퀘어 |
-| 2026-12-03 | [중기부 18.3조원 예산에 담긴 2027년 창업·벤처 정책의 방향…창업에서 실증·투자·상장까지 성장 전주기 지원](https://www.venturesquare.net/1133922/) | 벤처스퀘어 |
-| 2026-12-03 | [[VS 현장] 기술로 도전하고 글로벌로 도약하다…한국여성벤처협회 ‘2026 WVIS’ 개최](https://www.venturesquare.net/1133973/) | 벤처스퀘어 |
-| 2026-12-04 | [라이드플럭스, 380억원 규모 국가 자율주행 R&D 이끈다…E2E 넘어 VLA·WAM 융합 기술 개발](https://www.venturesquare.net/1134004/) | 벤처스퀘어 |
-| 2026-12-04 | [와이즈넛, 철강 숙련자의 노하우를 AI로 자산화…동국제강 5개 공정서 기술 실증한다](https://www.venturesquare.net/1134007/) | 벤처스퀘어 |
-| 2026-12-04 | [뤼튼테크놀로지스, IPO 주관사단에 모간스탠리 합류…글로벌 투자자 접점 넓힌다](https://www.venturesquare.net/1134008/) | 벤처스퀘어 |
-| 2026-12-04 | [당근, 중고거래 분쟁조정 체계 구축 공로 인정…공정거래위원장 표창 수상](https://www.venturesquare.net/1134020/) | 벤처스퀘어 |
-| 2026-12-04 | [핀다 이혜민 대표, ‘사람 살리는 금융’ 캠페인 참여…AI 기반 포용금융 실현 나서](https://www.venturesquare.net/1134027/) | 벤처스퀘어 |
-| 2026-12-04 | [와디즈, 올해의 펀딩 31팀 선정…제품 혁신부터 서포터 재구매까지 조명](https://www.venturesquare.net/1134034/) | 벤처스퀘어 |
+| 2026-12-04 | [홈페이지 원본 코드 건드리지 않고 검색 최적화…전승엽 소요유 대표, 기업의 디지털 운영 부담을 줄이다](https://www.venturesquare.net/1124020/) | 벤처스퀘어 |
+| 2026-12-04 | [지니더바틀 조윤수 대표, K-키즈 뷰티 20개국 수출 성과…성평등가족부 장관 표창](https://www.venturesquare.net/1134203/) | 벤처스퀘어 |
+| 2026-12-04 | [노타, 아마존 초거대 AI 모델 ‘에르고’ 경량화…B200 GPU 8장서 4장으로](https://www.venturesquare.net/1134216/) | 벤처스퀘어 |
+| 2026-12-04 | [무빈, 사람의 움직임을 휴머노이드 학습 데이터로…로보티즈와 데이터셋 공동 구축](https://www.venturesquare.net/1134215/) | 벤처스퀘어 |
+| 2026-12-04 | [부산연합기술지주, 지역 초기투자·창업 육성 공로 인정…중기부 장관 표창 수상](https://www.venturesquare.net/1134219/) | 벤처스퀘어 |
+| 2026-12-04 | [더파운더즈, 2년 만에 수출의 탑 6배 성장…아누아 이어 프롬랩스 육성](https://www.venturesquare.net/1134239/) | 벤처스퀘어 |
+| 2026-12-04 | [올이즈웰, 버스 노선번호를 호텔 예약 가격으로…대한민국광고대상 3년 연속 수상](https://www.venturesquare.net/1134241/) | 벤처스퀘어 |
+| 2026-12-04 | [스페이스뱅크, 300여 개 센서로 국가 산림유전자원 관리…AIoT 통합관제 시스템 구축](https://www.venturesquare.net/1134245/) | 벤처스퀘어 |
+| 2026-12-04 | [루드다이나믹스, 박명수·정준하 캐릭터에 로봇 기술 입혔다…리테일 시장 첫 진출](https://www.venturesquare.net/1134255/) | 벤처스퀘어 |
+| 2026-12-04 | [모닥불에너지, 히트펌프 구독으로 소상공인 난방비 부담 낮춘다…전국 13개 사업장 설치](https://www.venturesquare.net/1134262/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
