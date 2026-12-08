@@ -7,16 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-08 (KST)_
+_자동 갱신: 2026-12-09 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-08 | [2026년 5차 국립공주대학교 창업보육센터 입주기업 모집 2차 연장공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179819) | 국립공주대학교 산학협력 | K-Startup 사업공고 |
-| 2026-12-08 | [2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179906) | 광운대학교 산학협력단 | K-Startup 사업공고 |
-| 2026-12-08 | [[행사] 취·창업 통합 네트워킹 행사 「2026 나루 Chat」](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179924) | 마포청년창업취업지원센터 나루 | K-Startup 사업공고 |
-| 2026-12-08 | [1인기업 & 예비·초기창업자 환영! 강동50+센터 공유사무실 입주자 모집(~26.12.8.(화))](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179936) | 강동50플러스센터 | K-Startup 사업공고 |
 | 2026-12-09 | [<2026년 제조공정 마스터 클래스> 프로그램 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179806) | 충북Pro메이커센터 | K-Startup 사업공고 |
 | 2026-12-09 | [2026년 달구벌여성창업보육센터 6차 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179884) | 달구벌여성인력개발센터 | K-Startup 사업공고 |
 | 2026-12-09 | [2026 가죽·패션 소상공인 네트워킹데이 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179881) | 서울시 강동가죽제조지원센터 | K-Startup 사업공고 |
@@ -33,21 +29,25 @@ _자동 갱신: 2026-12-08 (KST)_
 | 2026-12-10 | [2026년 여성창업 멘토링 및 컨설팅 참여자 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179913) | 달구벌여성인력개발센터 | K-Startup 사업공고 |
 | 2026-12-10 | [모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929) | 동국대학교 산학협력단 BMC창업보육센터 | K-Startup 사업공고 |
 | 2026-12-11 | [2026 SVC Seoul Membership(Global) Recruitment Announcement](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178803) | President of KISED | K-Startup 사업공고 |
+| 2026-12-11 | [2026 SVC Seoul 멤버십(확장형) 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178802) | 창업진흥원장 | K-Startup 사업공고 |
+| 2026-12-11 | [신산업 분야 및 시장전문가 예비위원단 공개모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179698) | 창업진흥원 | K-Startup 사업공고 |
+| 2026-12-11 | [앤틀러 이노베이션 포럼 : Breakthrough & Scale](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179816) | 앤틀러코리아 주식회사  | K-Startup 사업공고 |
+| 2026-12-11 | [경기과학기술대학교 창업보육센터 입주기업 모집 10차](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179863) | 경기과학기술대학교 창업보육센터 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-07 | [[AI 시대 리더의 대화법] “버티기 힘듭니다”는 하소연이 아니었다…2030 팀원이 떠나기 전에 하는 말](https://www.venturesquare.net/1134672/) | 벤처스퀘어 |
-| 2026-12-07 | [윤회(CARE ID), 한국·아시아 DPP 협력체 출범…EU 수출기업의 공급망 데이터 대응 기반 구축](https://www.venturesquare.net/1134680/) | 벤처스퀘어 |
-| 2026-12-07 | [스미스, 파리 ‘이설’ 팝업에 샤이니 태민 IP 결합…팬덤에서 브랜드 경험으로](https://www.venturesquare.net/1134684/) | 벤처스퀘어 |
-| 2026-12-07 | [머니스테이션, 싱가포르 금융시장서 AI 투자분석 사업 확대…글로벌 기업 3곳과 PoC 진행](https://www.venturesquare.net/1134692/) | 벤처스퀘어 |
-| 2026-12-07 | [아마존, AI 추론 전용 칩 ‘트레이니움3SR’ 공개…자체 반도체 사업 연간 매출 환산액 250억 달러 돌파](https://www.venturesquare.net/1134691/) | 벤처스퀘어 |
-| 2026-12-07 | [마크로젠, 송도글로벌지놈센터 데이터 생산량 50% 증가…AI·로봇 기반 유전체 분석 체계 구축](https://www.venturesquare.net/1134717/) | 벤처스퀘어 |
-| 2026-12-07 | [이모션웨이브, 브라질 미디어그룹과 전략적 협력…AI 인프라 사업 남미로 확장](https://www.venturesquare.net/1134720/) | 벤처스퀘어 |
-| 2026-12-07 | [테솔로, 독자 개발 로봇 손으로 세계 시장 진출…20여 개국 수출·‘200만불 수출의 탑’ 수상](https://www.venturesquare.net/1134726/) | 벤처스퀘어 |
-| 2026-12-07 | [로레알코리아, 손 떨림에도 스스로 메이크업을…포용적 뷰티테크 ‘합타’ 국내 첫 공개](https://www.venturesquare.net/1134738/) | 벤처스퀘어 |
-| 2026-12-07 | [㈜두산 DDI, 생성형 AI 도입부터 클라우드 운영까지…AWS MSP 인증 획득](https://www.venturesquare.net/1134741/) | 벤처스퀘어 |
+| 2026-12-08 | [텐마인즈, 수면 기록 넘어 잠자는 환경까지 제어…‘AI 슬립봇 프로’ 사전 판매](https://www.venturesquare.net/1134961/) | 벤처스퀘어 |
+| 2026-12-08 | [와디즈, 펀딩에서 발굴한 소상공인 제품을 오프라인으로…광안리 크리스마스 마켓 개최](https://www.venturesquare.net/1134974/) | 벤처스퀘어 |
+| 2026-12-08 | [배럴, 수영복에서 기능성 언더웨어로…592억원에 컴포트랩 인수 계약](https://www.venturesquare.net/1134973/) | 벤처스퀘어 |
+| 2026-12-08 | [히든스카우트, 관리만 하는 팀장은 옛말…2026년 경력직 채용 키워드는 ‘실무형 리더와 AI’](https://www.venturesquare.net/1134986/) | 벤처스퀘어 |
+| 2026-12-08 | [퀀팃투자자문, 상품 선택보다 자산 설계 먼저…AI 자산관리 앱 ‘플랜팃’ 전면 개편](https://www.venturesquare.net/1134997/) | 벤처스퀘어 |
+| 2026-12-08 | [메가존클라우드, 모든 AI 판단에 LLM이 필요한 것은 아니다…美 아티큘레이트 국내 마스터 총판 계약 성공](https://www.venturesquare.net/1135004/) | 벤처스퀘어 |
+| 2026-12-08 | [스파크랩, 개발자 없는 창업가도 AI와 팀을 이룬다…‘스파크클로’ 2기 모집](https://www.venturesquare.net/1135011/) | 벤처스퀘어 |
+| 2026-12-08 | [부산창조경제혁신센터, 대기업의 산업 현장을 스타트업의 실증 무대로…15개 오픈이노베이션 과제 성과 공유한다](https://www.venturesquare.net/1135015/) | 벤처스퀘어 |
+| 2026-12-08 | [엘리스그룹, AI 커닝을 AI로 잡는다…스마트안경부터 답안 작성 패턴까지 분석](https://www.venturesquare.net/1135029/) | 벤처스퀘어 |
+| 2026-12-08 | [비주얼캠프, 정답보다 읽는 과정에 주목…AI 시선추적 기반 전국 문해력 역량평가 개최한다](https://www.venturesquare.net/1135037/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
