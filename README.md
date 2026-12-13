@@ -7,19 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-13 (KST)_
+_자동 갱신: 2026-12-14 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-13 | [2027년 「송파ICT청년창업지원센터」 입주 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179824) | 송파ICT청년창업지원센터장 | K-Startup 사업공고 |
-| 2026-12-13 | [2026년 제2차 공간정보 창업지원센터 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179905) | 한국국토정보공사 | K-Startup 사업공고 |
-| 2026-12-13 | [[서울소셜벤처허브] 2027년 서울소셜벤처허브 1차 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179850) | 서울소셜벤처허브 | K-Startup 사업공고 |
-| 2026-12-13 | [[강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179926) | 서울특별시 강남구청 | K-Startup 사업공고 |
-| 2026-12-13 | [경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179950) | 경기도경제과학진흥 | K-Startup 사업공고 |
-| 2026-12-13 | [[유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179948) | 유디임팩트 | K-Startup 사업공고 |
-| 2026-12-13 | [2026년 모두의 창업 재도전 프로그램 2회차 "Startup Re– AI로 다시 만드는 창업 아이디어" 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975) | 관악중소벤처진흥원 | K-Startup 사업공고 |
 | 2026-12-14 | [2026년 8회차 지식재산권 무료 초청교육 수요조사](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179717) | 한국특허정보원 | K-Startup 사업공고 |
 | 2026-12-14 | [2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911) | 씨엔티테크(주) | K-Startup 사업공고 |
 | 2026-12-14 | [dcamp global Gateway x GENDA Capital](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891) | 재단법인 은행권청년창업재단 | K-Startup 사업공고 |
@@ -33,11 +26,20 @@ _자동 갱신: 2026-12-13 (KST)_
 | 2026-12-16 | [2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964) | 극지연구소 | K-Startup 사업공고 |
 | 2026-12-16 | [2027년 창업 및 충북지역기업지원사업설명회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179963) | 충북대학교 글로벌(G)테크벤처센터 | K-Startup 사업공고 |
 | 2026-12-16 | [2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179961) | 강북창업지원센터 | K-Startup 사업공고 |
+| 2026-12-16 | [2026 GIPA 스마트테크 사업 성과공유회 개최](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179974) | 고양산업진흥원 | K-Startup 사업공고 |
+| 2026-12-16 | [2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986) | 광진경제허브센터 | K-Startup 사업공고 |
+| 2026-12-17 | [2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888) | 서울창업허브 창동 | K-Startup 사업공고 |
+| 2026-12-17 | [2026년 서울형 R&D 성과공유회 개최 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179960) | 서울경제진흥원 | K-Startup 사업공고 |
+| 2026-12-17 | [[도봉구청년창업센터] 2027년 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179959) | 도봉구 청년창업센터장 | K-Startup 사업공고 |
+| 2026-12-17 | [서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179972) | 서대문구청장 | K-Startup 사업공고 |
+| 2026-12-18 | [2027년 상반기 KDB NextONE 대구 1기 스타트업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179828) | 씨엔티테크 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
+| 2026-12-13 | [[문지은의 미래산업 리포트] 2035 중국, ‘지능 봉쇄’를 넘어 산업권력을 노리다](https://www.venturesquare.net/1136754/) | 벤처스퀘어 |
+| 2026-12-13 | [[VS 기획] 무신사는 성수역, 토스는 신논현역, 라이너는 홍대입구역…스타트업은 왜 지하철 역명에 투자할까](https://www.venturesquare.net/1136776/) | 벤처스퀘어 |
 | 2026-12-11 | [[리포트+] AI는 일하는 방식을 바꿨지만 창업자의 낙관론은 줄었다…데이터로 돌아본 2026년 스타트업 생태계 결산](https://www.venturesquare.net/1136722/) | 벤처스퀘어 |
 | 2026-12-12 | [[VS 기획] 스마트폰을 꺼내지 않는 시대…구글은 왜 AI를 안경에 담았나](https://www.venturesquare.net/1136711/) | 벤처스퀘어 |
 | 2026-12-12 | [티오리 ‘진트’ 팀, 글로벌 클라우드 보안 대회 3위…출전 종목 모두 취약점 검증 성공](https://www.venturesquare.net/1136740/) | 벤처스퀘어 |
@@ -46,8 +48,6 @@ _자동 갱신: 2026-12-13 (KST)_
 | 2026-12-11 | [시높시스, 반도체 설계 탐색 범위 최대 100배로…AI·멀티피직스 통합 ‘센타우루스 II’ 공개](https://www.venturesquare.net/1135965/) | 벤처스퀘어 |
 | 2026-12-11 | [시선AI, 일본 노후 IT 시스템 전환 수요 겨냥…테크노블러드와 AI·보안 솔루션 공급 계약](https://www.venturesquare.net/1135976/) | 벤처스퀘어 |
 | 2026-12-11 | [팀스파르타, AI 교육 설문 1.9만건 분석…기업 AX의 과제는 ‘현업 적용’](https://www.venturesquare.net/1135979/) | 벤처스퀘어 |
-| 2026-12-11 | [ZUZU·미래에셋증권, 상법 개정 이후 기업의 주식보상 전략 모색…‘2027 자본시장’ 세미나 개최](https://www.venturesquare.net/1135997/) | 벤처스퀘어 |
-| 2026-12-11 | [크래프톤, 이스탄불서 배틀그라운드 세계 최강팀 가린다…‘펍지 유나이티드 2026’ 개막](https://www.venturesquare.net/1135998/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
