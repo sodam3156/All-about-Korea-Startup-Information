@@ -7,21 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-18 (KST)_
+_자동 갱신: 2026-12-19 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-18 | [2027년 상반기 KDB NextONE 대구 1기 스타트업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179828) | 씨엔티테크 | K-Startup 사업공고 |
-| 2026-12-18 | [2027년 상반기 KDB NextONE 14기 스타트업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179818) | 씨엔티테크 | K-Startup 사업공고 |
-| 2026-12-18 | [2027년 상반기 KDB NextONE 부산 6기 기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179815) | 한국산업은행 지역성장부문장 | K-Startup 사업공고 |
-| 2026-12-18 | [「벤처확인 도전기업」인증 획득 가능성 진단 평가 신청기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179954) | (사)한국중소기업발전협회 | K-Startup 사업공고 |
-| 2026-12-18 | [2027년 서울영커리언스 인턴십 참여기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179952) | 서울특별시 | K-Startup 사업공고 |
-| 2026-12-18 | [2027 상반기 중랑창업지원센터 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179931) | 중랑창업지원센터 | K-Startup 사업공고 |
-| 2026-12-18 | [2030 해외창업 아카데미](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179893) | (재)한국시장경제진흥원 | K-Startup 사업공고 |
-| 2026-12-18 | [2027년 대전광역시 서구 청년창업지원센터 입주기업 1차 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179966) | 대전서구청년창업지원센터 | K-Startup 사업공고 |
-| 2026-12-18 | [2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179978) | 서울창업허브 창동 | K-Startup 사업공고 |
 | 2026-12-20 | [[코칭데이] 현직 엔지니어가 직접 검토하는 하드웨어 설계·금형·양산 1:1 무료 상담](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179934) | 인탑스 주식회사  | K-Startup 사업공고 |
 | 2026-12-20 | [2026 년 법인 이익잉여금·가지급금 정리 무료 사전검진 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179968) | (사)한국중소기업발전협회 | K-Startup 사업공고 |
 | 2026-12-20 | [한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983) | 한국항공대학교 창업보육센터 | K-Startup 사업공고 |
@@ -29,25 +20,34 @@ _자동 갱신: 2026-12-18 (KST)_
 | 2026-12-21 | [인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939) | (재)인천테크노파크 | K-Startup 사업공고 |
 | 2026-12-21 | [[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971) | 숭실대학교 캠퍼스타운사업단 | K-Startup 사업공고 |
 | 2026-12-21 | [2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965) | 서울그린바이오허브 센터장 | K-Startup 사업공고 |
+| 2026-12-21 | [2026년 서울창업허브 창동 성과공유회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988) | 서울창업허브 창동 | K-Startup 사업공고 |
+| 2026-12-21 | [투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987) | 서초창업스테이션 | K-Startup 사업공고 |
 | 2026-12-22 | [2027년 한국장학재단 창업기숙사 입주생 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179908) | 한국장학재단 | K-Startup 사업공고 |
+| 2026-12-22 | [2027년도 종로청년창업센터 입주기업 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008) | 성균관대학교 창업지원단 | K-Startup 사업공고 |
 | 2026-12-23 | [창업 초보를 위한 창업 A-Z 교육](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179912) | 하우그로우 원격평생교육원 | K-Startup 사업공고 |
 | 2026-12-23 | [2027년 창업중심대학 신규 주관기관 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941) | 중소벤처기업부 | K-Startup 사업공고 |
 | 2026-12-23 | [2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953) | 중소벤처기업부 장관 | K-Startup 사업공고 |
+| 2026-12-23 | [2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005) | 주식회사 내비온파트너스 | K-Startup 사업공고 |
+| 2026-12-23 | [실패하지 않는 사업계획서 작성 전략 : PSST 구조 완전 정복(제12차 DDM 벤처스타트업 아카데미)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179993) | DDM 청년창업센터 유니콘  | K-Startup 사업공고 |
+| 2026-12-24 | [2027 첨단산업 스케일업 참여 희망기업 수요조사](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179947) | 의정부시 | K-Startup 사업공고 |
+| 2026-12-27 | [2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935) | 국립대학법인 인천대학교 | K-Startup 사업공고 |
+| 2026-12-28 | [2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887) | 중소벤처기업부 장관 | K-Startup 사업공고 |
+| 2026-12-28 | [2027년 1월 KICXUP 서울 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179977) | 한국산업단지공단,씨엔티테크 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-17 | [씨엔티테크, 스포츠와 AI·웰니스의 결합에서 찾은 성장 기회…스타트업 15개사 육성 성과 공유](https://www.venturesquare.net/1138317/) | 벤처스퀘어 |
-| 2026-12-17 | [트립스토어, 여행상품 500만개를 AI 에이전트와 연결…메타·시에라 주도 ‘포피’ 설계 파트너 합류](https://www.venturesquare.net/1138325/) | 벤처스퀘어 |
-| 2026-12-17 | [벤처기업협회, 채용부터 신입직원 정착까지…고용서비스 우수기관 2회 연속 선정](https://www.venturesquare.net/1138336/) | 벤처스퀘어 |
-| 2026-12-17 | [다쏘시스템, 화장품 개발을 가상 실험실로 옮기다…CES 2027서 ‘뷰티 사이언스’ 공개](https://www.venturesquare.net/1138339/) | 벤처스퀘어 |
-| 2026-12-17 | [래블업, GPU 확보 넘어 AI 토큰 생산 경쟁으로…‘토큰 팩토리 스위트’ 출시](https://www.venturesquare.net/1138356/) | 벤처스퀘어 |
-| 2026-12-17 | [엑스포럼 신현대 대표, 전시산업을 서울의 관광 자산으로…‘2026 서울관광대상’ 시장 표창 수상](https://www.venturesquare.net/1138350/) | 벤처스퀘어 |
-| 2026-12-17 | [비이아이(BEI), 전고체전지 양산의 비용 장벽 낮춘다…262.7억원 규모 DCP 과제 최종 선정](https://www.venturesquare.net/1138360/) | 벤처스퀘어 |
-| 2026-12-17 | [유메타랩, 운세 산업에 AI 기술 접목…‘호리AI’ 출시 10개월 만에 매출 30억원](https://www.venturesquare.net/1138376/) | 벤처스퀘어 |
-| 2026-12-17 | [씨엔티테크, 벤처스튜디오 1호 ‘닥터 두리틀’ 흥행 가능성 확인…뮤지컬 일간 예매 7위](https://www.venturesquare.net/1138384/) | 벤처스퀘어 |
-| 2026-12-17 | [유모스원, 4개 물류·모빌리티 서비스 ‘잇’으로 일원화…창고관리 ‘잇스탁’ 1.0 선보여](https://www.venturesquare.net/1138396/) | 벤처스퀘어 |
+| 2026-12-18 | [인크로스, 커머스 밖에서 찾은 광고 시장…크리테오 신규 비즈니스 매출 125% 증가](https://www.venturesquare.net/1138534/) | 벤처스퀘어 |
+| 2026-12-18 | [딥엑스, CES 2027서 피지컬 AI의 상용화 해법 찾는다…AWS·에릭슨·가와사키·리퀴드 AI 한자리에](https://www.venturesquare.net/1138562/) | 벤처스퀘어 |
+| 2026-12-18 | [임팩터스, 교사의 평가 부담을 AI로 덜다…KERIS 에듀테크 실증 공모전 우수상](https://www.venturesquare.net/1138561/) | 벤처스퀘어 |
+| 2026-12-18 | [벤처기업협회, 벤처천억기업 콜로세움 등 혁신기업 4개사 합류…임원사 92개사로](https://www.venturesquare.net/1138574/) | 벤처스퀘어 |
+| 2026-12-18 | [트레드링스, 선박 지연 예측이 물류 비용 바꾼다…AI-ETA 적용 시 운영비 평균 15.5% 절감](https://www.venturesquare.net/1138577/) | 벤처스퀘어 |
+| 2026-12-18 | [제주창조경제혁신센터, 500억원 지역성장펀드 조성 기반에 스타트업 투자 연결…인베스터데이 개최](https://www.venturesquare.net/1138588/) | 벤처스퀘어 |
+| 2026-12-18 | [맛집의 레시피가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페스타 2026’](https://www.venturesquare.net/1138612/) | 벤처스퀘어 |
+| 2026-12-18 | [디지털상공인연합, ‘라이프스타일 스타트업 컨퍼런스’ 개최…글로벌·AI 성장 해법 공유](https://www.venturesquare.net/1138624/) | 벤처스퀘어 |
+| 2026-12-19 | [[리포트+] 정부가 단 하나의 제도만 바꿀 수 있다면?…스타트업 경영진과 재직자 500명에게 물었다](https://www.venturesquare.net/1138631/) | 벤처스퀘어 |
+| 2026-12-19 | [스페이스뱅크, 카메라 없이 생체신호 감지…장애인 직업훈련시설에 AI 안전관제 구축](https://www.venturesquare.net/1138641/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
