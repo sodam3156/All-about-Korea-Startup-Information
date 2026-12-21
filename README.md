@@ -7,15 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-20 (KST)_
+_자동 갱신: 2026-12-21 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-20 | [[코칭데이] 현직 엔지니어가 직접 검토하는 하드웨어 설계·금형·양산 1:1 무료 상담](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179934) | 인탑스 주식회사  | K-Startup 사업공고 |
-| 2026-12-20 | [2026 년 법인 이익잉여금·가지급금 정리 무료 사전검진 지원사업](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179968) | (사)한국중소기업발전협회 | K-Startup 사업공고 |
-| 2026-12-20 | [한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983) | 한국항공대학교 창업보육센터 | K-Startup 사업공고 |
 | 2026-12-21 | [ICT 규제샌드박스 AI 기반 규제확인 서비스](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179267) | 정보통신산업진흥원 | K-Startup 사업공고 |
 | 2026-12-21 | [인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939) | (재)인천테크노파크 | K-Startup 사업공고 |
 | 2026-12-21 | [[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971) | 숭실대학교 캠퍼스타운사업단 | K-Startup 사업공고 |
@@ -33,21 +30,24 @@ _자동 갱신: 2026-12-20 (KST)_
 | 2026-12-27 | [2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935) | 국립대학법인 인천대학교 | K-Startup 사업공고 |
 | 2026-12-28 | [2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887) | 중소벤처기업부 장관 | K-Startup 사업공고 |
 | 2026-12-28 | [2027년 1월 KICXUP 서울 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179977) | 한국산업단지공단,씨엔티테크 | K-Startup 사업공고 |
+| 2026-12-28 | [중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002) | 주식회사 킹고스프링 | K-Startup 사업공고 |
+| 2026-12-28 | [[글로벌진출] 82 On Stage: The Road to 82 Startup Week 2027 참가기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179995) | 주식회사 유나이티드코리안파운더스 | K-Startup 사업공고 |
+| 2026-12-28 | [2027. 야탑유스센터 청년성장지원『이룸』카페 초기창업팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991) | 야탑유스센터 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-19 | [[리포트+] AI를 배우는 시대에서 AI로 일하는 시대로…2027년 기업교육은 무엇을 가르쳐야 할까](https://www.venturesquare.net/1138650/) | 벤처스퀘어 |
-| 2026-12-20 | [세화피앤씨 자회사 플레이엑스스튜디오, K팝 IP와 향수의 만남…성수서 리센느 팝업 운영](https://www.venturesquare.net/1138661/) | 벤처스퀘어 |
-| 2026-12-20 | [쿠팡, 경기 중소상공인 70여개사 온라인 유통 지원…청년 창업 컨설팅도 진행](https://www.venturesquare.net/1138672/) | 벤처스퀘어 |
-| 2026-12-20 | [[VS 기획] 현미경에서 슈퍼컴퓨터로…생명과학은 어떻게 컴퓨팅 산업이 되어가는가](https://www.venturesquare.net/1138679/) | 벤처스퀘어 |
-| 2026-12-18 | [인크로스, 커머스 밖에서 찾은 광고 시장…크리테오 신규 비즈니스 매출 125% 증가](https://www.venturesquare.net/1138534/) | 벤처스퀘어 |
-| 2026-12-18 | [딥엑스, CES 2027서 피지컬 AI의 상용화 해법 찾는다…AWS·에릭슨·가와사키·리퀴드 AI 한자리에](https://www.venturesquare.net/1138562/) | 벤처스퀘어 |
-| 2026-12-18 | [임팩터스, 교사의 평가 부담을 AI로 덜다…KERIS 에듀테크 실증 공모전 우수상](https://www.venturesquare.net/1138561/) | 벤처스퀘어 |
-| 2026-12-18 | [벤처기업협회, 벤처천억기업 콜로세움 등 혁신기업 4개사 합류…임원사 92개사로](https://www.venturesquare.net/1138574/) | 벤처스퀘어 |
-| 2026-12-18 | [트레드링스, 선박 지연 예측이 물류 비용 바꾼다…AI-ETA 적용 시 운영비 평균 15.5% 절감](https://www.venturesquare.net/1138577/) | 벤처스퀘어 |
-| 2026-12-18 | [제주창조경제혁신센터, 500억원 지역성장펀드 조성 기반에 스타트업 투자 연결…인베스터데이 개최](https://www.venturesquare.net/1138588/) | 벤처스퀘어 |
+| 2026-12-21 | [AI 캐릭터와 나눈 대화가 웹툰·드라마로…보이스루, ‘매들랭’ 한·일 동시 출시](https://www.venturesquare.net/1138791/) | 벤처스퀘어 |
+| 2026-12-21 | [의사·약사 신용평가해 온 모우다, 수의사 850명 참여한 벳아너스와 동물의료 금융 시장 진출](https://www.venturesquare.net/1138800/) | 벤처스퀘어 |
+| 2026-12-21 | [인턴도 현업과 같은 AI 도구 쓴다…‘퀸잇’ 운영사 라포랩스, 6개 직무 신입 채용](https://www.venturesquare.net/1138807/) | 벤처스퀘어 |
+| 2026-12-21 | [한국 취업 희망하는 외국인 인재 600여 명 한자리에…스텔업·원티드랩·월스트리트 잉글리시 공동 개최](https://www.venturesquare.net/1138818/) | 벤처스퀘어 |
+| 2026-12-21 | [네이버, 일상 AI 에이전트 ‘버드’ 초기 이용자 확보 나서…친구 초대하면 최대 2만 포인트](https://www.venturesquare.net/1138826/) | 벤처스퀘어 |
+| 2026-12-21 | [국내 롯데백화점서 쓰던 협업툴, 베트남까지…토스랩 ‘잔디’ 하노이 2개 점포 공급](https://www.venturesquare.net/1138829/) | 벤처스퀘어 |
+| 2026-12-21 | [한·미·일 검색 데이터 3PB로 소비자 구매 의도 읽는 어센트 AI, AI·SW 기업 경쟁력 대상 최우수상](https://www.venturesquare.net/1138837/) | 벤처스퀘어 |
+| 2026-12-21 | [첫날 AI로 제품 만들고 이튿날 고객 만났다…소풍커넥트, 대구 창업 도전자 9개 팀 지원](https://www.venturesquare.net/1138842/) | 벤처스퀘어 |
+| 2026-12-21 | [SNS ‘짤’에서 팝업스토어까지…콘콘, 안경만두·꺅두기 굿즈 공개 하루 만에 70만 조회](https://www.venturesquare.net/1138845/) | 벤처스퀘어 |
+| 2026-12-21 | [여성 체형 16만 건 분석해 속옷 설계하는 라이크낫, 씨엔티테크서 세 번째 후속투자 유치](https://www.venturesquare.net/1138861/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
