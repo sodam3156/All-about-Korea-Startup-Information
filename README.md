@@ -7,18 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-21 (KST)_
+_자동 갱신: 2026-12-22 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-21 | [ICT 규제샌드박스 AI 기반 규제확인 서비스](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179267) | 정보통신산업진흥원 | K-Startup 사업공고 |
-| 2026-12-21 | [인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939) | (재)인천테크노파크 | K-Startup 사업공고 |
-| 2026-12-21 | [[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971) | 숭실대학교 캠퍼스타운사업단 | K-Startup 사업공고 |
-| 2026-12-21 | [2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965) | 서울그린바이오허브 센터장 | K-Startup 사업공고 |
-| 2026-12-21 | [2026년 서울창업허브 창동 성과공유회](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988) | 서울창업허브 창동 | K-Startup 사업공고 |
-| 2026-12-21 | [투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987) | 서초창업스테이션 | K-Startup 사업공고 |
 | 2026-12-22 | [2027년 한국장학재단 창업기숙사 입주생 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179908) | 한국장학재단 | K-Startup 사업공고 |
 | 2026-12-22 | [2027년도 종로청년창업센터 입주기업 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008) | 성균관대학교 창업지원단 | K-Startup 사업공고 |
 | 2026-12-23 | [창업 초보를 위한 창업 A-Z 교육](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179912) | 하우그로우 원격평생교육원 | K-Startup 사업공고 |
@@ -33,21 +27,27 @@ _자동 갱신: 2026-12-21 (KST)_
 | 2026-12-28 | [중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002) | 주식회사 킹고스프링 | K-Startup 사업공고 |
 | 2026-12-28 | [[글로벌진출] 82 On Stage: The Road to 82 Startup Week 2027 참가기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179995) | 주식회사 유나이티드코리안파운더스 | K-Startup 사업공고 |
 | 2026-12-28 | [2027. 야탑유스센터 청년성장지원『이룸』카페 초기창업팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991) | 야탑유스센터 | K-Startup 사업공고 |
+| 2026-12-29 | [「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000) | 창업진흥원장 | K-Startup 사업공고 |
+| 2026-12-29 | [CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179994) | The Bridge Circle (TBC) | K-Startup 사업공고 |
+| 2026-12-29 | [동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910) | 동국대학교 창업보육센터 | K-Startup 사업공고 |
+| 2026-12-30 | [[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984) | 한국전자정보통신산업진흥회 | K-Startup 사업공고 |
+| 2026-12-30 | [동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997) | 동작구청 | K-Startup 사업공고 |
+| 2026-12-31 | [창업-BuS in 세종, 수요투자 라운드 참여기업 모집](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10434&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-21 | [AI 캐릭터와 나눈 대화가 웹툰·드라마로…보이스루, ‘매들랭’ 한·일 동시 출시](https://www.venturesquare.net/1138791/) | 벤처스퀘어 |
-| 2026-12-21 | [의사·약사 신용평가해 온 모우다, 수의사 850명 참여한 벳아너스와 동물의료 금융 시장 진출](https://www.venturesquare.net/1138800/) | 벤처스퀘어 |
-| 2026-12-21 | [인턴도 현업과 같은 AI 도구 쓴다…‘퀸잇’ 운영사 라포랩스, 6개 직무 신입 채용](https://www.venturesquare.net/1138807/) | 벤처스퀘어 |
-| 2026-12-21 | [한국 취업 희망하는 외국인 인재 600여 명 한자리에…스텔업·원티드랩·월스트리트 잉글리시 공동 개최](https://www.venturesquare.net/1138818/) | 벤처스퀘어 |
-| 2026-12-21 | [네이버, 일상 AI 에이전트 ‘버드’ 초기 이용자 확보 나서…친구 초대하면 최대 2만 포인트](https://www.venturesquare.net/1138826/) | 벤처스퀘어 |
-| 2026-12-21 | [국내 롯데백화점서 쓰던 협업툴, 베트남까지…토스랩 ‘잔디’ 하노이 2개 점포 공급](https://www.venturesquare.net/1138829/) | 벤처스퀘어 |
-| 2026-12-21 | [한·미·일 검색 데이터 3PB로 소비자 구매 의도 읽는 어센트 AI, AI·SW 기업 경쟁력 대상 최우수상](https://www.venturesquare.net/1138837/) | 벤처스퀘어 |
-| 2026-12-21 | [첫날 AI로 제품 만들고 이튿날 고객 만났다…소풍커넥트, 대구 창업 도전자 9개 팀 지원](https://www.venturesquare.net/1138842/) | 벤처스퀘어 |
-| 2026-12-21 | [SNS ‘짤’에서 팝업스토어까지…콘콘, 안경만두·꺅두기 굿즈 공개 하루 만에 70만 조회](https://www.venturesquare.net/1138845/) | 벤처스퀘어 |
-| 2026-12-21 | [여성 체형 16만 건 분석해 속옷 설계하는 라이크낫, 씨엔티테크서 세 번째 후속투자 유치](https://www.venturesquare.net/1138861/) | 벤처스퀘어 |
+| 2026-12-22 | [실적 부진에 투자금 조기상환 요구 제한하나…중기부, 벤처투자 불공정 계약 개선 추진](https://www.venturesquare.net/1139218/) | 벤처스퀘어 |
+| 2026-12-22 | [스테이블코인으로 받은 급여, 비자카드로 쓴다…문페이, 기업용 카드 솔루션 출시](https://www.venturesquare.net/1139245/) | 벤처스퀘어 |
+| 2026-12-22 | [전화부터 식당 예약·쇼핑까지 대신하는 AI ‘피클’, 알토스벤처스 등에서 1,000억 원 투자 유치](https://www.venturesquare.net/1139258/) | 벤처스퀘어 |
+| 2026-12-22 | [제주 감귤부터 논산 딸기까지…삼쩜삼고향사랑기부, 전국 16개 지자체 답례품 한곳에](https://www.venturesquare.net/1139259/) | 벤처스퀘어 |
+| 2026-12-22 | [농식품 수출 통계 분석부터 보고서 작성까지…베스핀글로벌, aT 대화형 AI ‘채티’ 고도화](https://www.venturesquare.net/1139275/) | 벤처스퀘어 |
+| 2026-12-22 | [블록체인 지갑으로 커피 사고 환불까지…람다256, 신한카드와 ‘SOL토큰’ 결제 실증 완료](https://www.venturesquare.net/1139274/) | 벤처스퀘어 |
+| 2026-12-22 | [스타트업 발굴부터 기술 검증·투자까지…더인벤션랩, 오픈이노베이션 사업 매출 86% 성장](https://www.venturesquare.net/1139292/) | 벤처스퀘어 |
+| 2026-12-22 | [기업교육 예산은 그대로, AI 교육은 늘린다…휴넷이 분석한 2027년 기업교육 트렌드](https://www.venturesquare.net/1139285/) | 벤처스퀘어 |
+| 2026-12-22 | [향기마케팅 기술로 생활용품 시장 넓히는 센트온…‘순백수’로 강소기업대상 5년 연속 수상](https://www.venturesquare.net/1139300/) | 벤처스퀘어 |
+| 2026-12-22 | [냉장고 속 재료로 세계 요리 1,000가지 찾는다…캐시로플렛폼, ‘위쿡 월드 레시피’ 출시](https://www.venturesquare.net/1139310/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
