@@ -7,14 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-22 (KST)_
+_자동 갱신: 2026-12-23 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-22 | [2027년 한국장학재단 창업기숙사 입주생 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179908) | 한국장학재단 | K-Startup 사업공고 |
-| 2026-12-22 | [2027년도 종로청년창업센터 입주기업 모집 안내](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008) | 성균관대학교 창업지원단 | K-Startup 사업공고 |
 | 2026-12-23 | [창업 초보를 위한 창업 A-Z 교육](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179912) | 하우그로우 원격평생교육원 | K-Startup 사업공고 |
 | 2026-12-23 | [2027년 창업중심대학 신규 주관기관 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941) | 중소벤처기업부 | K-Startup 사업공고 |
 | 2026-12-23 | [2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953) | 중소벤처기업부 장관 | K-Startup 사업공고 |
@@ -33,21 +31,23 @@ _자동 갱신: 2026-12-22 (KST)_
 | 2026-12-30 | [[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984) | 한국전자정보통신산업진흥회 | K-Startup 사업공고 |
 | 2026-12-30 | [동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997) | 동작구청 | K-Startup 사업공고 |
 | 2026-12-31 | [창업-BuS in 세종, 수요투자 라운드 참여기업 모집](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10434&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
+| 2026-12-31 | [대국민 창업 오디션「모두의 창업」](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10358&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
+| 2026-12-31 | [세종 스타트업 원스톱 지원센터] 2025년 12월 창업 상담 예약 신청 안내](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10228&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-22 | [실적 부진에 투자금 조기상환 요구 제한하나…중기부, 벤처투자 불공정 계약 개선 추진](https://www.venturesquare.net/1139218/) | 벤처스퀘어 |
-| 2026-12-22 | [스테이블코인으로 받은 급여, 비자카드로 쓴다…문페이, 기업용 카드 솔루션 출시](https://www.venturesquare.net/1139245/) | 벤처스퀘어 |
-| 2026-12-22 | [전화부터 식당 예약·쇼핑까지 대신하는 AI ‘피클’, 알토스벤처스 등에서 1,000억 원 투자 유치](https://www.venturesquare.net/1139258/) | 벤처스퀘어 |
-| 2026-12-22 | [제주 감귤부터 논산 딸기까지…삼쩜삼고향사랑기부, 전국 16개 지자체 답례품 한곳에](https://www.venturesquare.net/1139259/) | 벤처스퀘어 |
-| 2026-12-22 | [농식품 수출 통계 분석부터 보고서 작성까지…베스핀글로벌, aT 대화형 AI ‘채티’ 고도화](https://www.venturesquare.net/1139275/) | 벤처스퀘어 |
-| 2026-12-22 | [블록체인 지갑으로 커피 사고 환불까지…람다256, 신한카드와 ‘SOL토큰’ 결제 실증 완료](https://www.venturesquare.net/1139274/) | 벤처스퀘어 |
-| 2026-12-22 | [스타트업 발굴부터 기술 검증·투자까지…더인벤션랩, 오픈이노베이션 사업 매출 86% 성장](https://www.venturesquare.net/1139292/) | 벤처스퀘어 |
-| 2026-12-22 | [기업교육 예산은 그대로, AI 교육은 늘린다…휴넷이 분석한 2027년 기업교육 트렌드](https://www.venturesquare.net/1139285/) | 벤처스퀘어 |
-| 2026-12-22 | [향기마케팅 기술로 생활용품 시장 넓히는 센트온…‘순백수’로 강소기업대상 5년 연속 수상](https://www.venturesquare.net/1139300/) | 벤처스퀘어 |
-| 2026-12-22 | [냉장고 속 재료로 세계 요리 1,000가지 찾는다…캐시로플렛폼, ‘위쿡 월드 레시피’ 출시](https://www.venturesquare.net/1139310/) | 벤처스퀘어 |
+| 2026-12-22 | [AI가 판단하고 디지털 트윈으로 검증하는 자율공장…엠아이큐브솔루션, 중기부 스마트제조기술 전문기업 선정](https://www.venturesquare.net/1139523/) | 벤처스퀘어 |
+| 2026-12-22 | [위플로, 미 육군 정찰 드론 ‘블랙위도우’에 AI 진단 기술 적용 추진…美 레드캣과 협력](https://www.venturesquare.net/1139522/) | 벤처스퀘어 |
+| 2026-12-22 | [[VS 기획] 사람을 연결하는 것만으로 충분할까…미리 보는 2027년 ‘만남과 관계’ 비즈니스의 방향](https://www.venturesquare.net/1139431/) | 벤처스퀘어 |
+| 2026-12-22 | [화이트스캔, 12시간 뒤 도시 인구 내다보는 ‘WhiteOS’로 CES 2027 혁신상](https://www.venturesquare.net/1139525/) | 벤처스퀘어 |
+| 2026-12-22 | [AI에 맡긴 퇴직연금 3분의 1은 ‘핀트’가 운용…디셈버앤컴퍼니, IRP 가입금액 1년 새 84% 증가](https://www.venturesquare.net/1139529/) | 벤처스퀘어 |
+| 2026-12-22 | [손끝으로 동화를 읽는 아이들…kt 밀리의서재, 임직원이 만든 점자동화책 기증](https://www.venturesquare.net/1139540/) | 벤처스퀘어 |
+| 2026-12-22 | [집주인 동의 없이 월세도 카드로 낸다…다방, 주거비 결제 시장 공략](https://www.venturesquare.net/1139549/) | 벤처스퀘어 |
+| 2026-12-22 | [워터베이션, ‘큐에어워셔’로 프리 A 브릿지 투자 유치](https://www.venturesquare.net/1139545/) | 벤처스퀘어 |
+| 2026-12-22 | [직원 85.6%가 AI 상시 활용하는데 기업은?…인핸스, 개인과 조직의 AI 전환 격차 분석](https://www.venturesquare.net/1139572/) | 벤처스퀘어 |
+| 2026-12-22 | [번호판 찍으면 접수하고 AI가 정비 내역 작성…데이티움 ‘카호스’, 회원 정비소 2만 곳 육박](https://www.venturesquare.net/1139574/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
