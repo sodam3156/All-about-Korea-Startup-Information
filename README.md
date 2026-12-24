@@ -7,24 +7,22 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-23 (KST)_
+_자동 갱신: 2026-12-24 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-23 | [창업 초보를 위한 창업 A-Z 교육](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179912) | 하우그로우 원격평생교육원 | K-Startup 사업공고 |
-| 2026-12-23 | [2027년 창업중심대학 신규 주관기관 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941) | 중소벤처기업부 | K-Startup 사업공고 |
-| 2026-12-23 | [2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953) | 중소벤처기업부 장관 | K-Startup 사업공고 |
-| 2026-12-23 | [2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005) | 주식회사 내비온파트너스 | K-Startup 사업공고 |
-| 2026-12-23 | [실패하지 않는 사업계획서 작성 전략 : PSST 구조 완전 정복(제12차 DDM 벤처스타트업 아카데미)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179993) | DDM 청년창업센터 유니콘  | K-Startup 사업공고 |
 | 2026-12-24 | [2027 첨단산업 스케일업 참여 희망기업 수요조사](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179947) | 의정부시 | K-Startup 사업공고 |
+| 2026-12-24 | [호서대학교 서울창업보육센터 신규입주모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022) | 호서대학교 서울창업보육센터 | K-Startup 사업공고 |
 | 2026-12-27 | [2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935) | 국립대학법인 인천대학교 | K-Startup 사업공고 |
+| 2026-12-27 | [[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017) | 서울시립대학교 창업지원단(캠퍼스타운) | K-Startup 사업공고 |
 | 2026-12-28 | [2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887) | 중소벤처기업부 장관 | K-Startup 사업공고 |
 | 2026-12-28 | [2027년 1월 KICXUP 서울 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179977) | 한국산업단지공단,씨엔티테크 | K-Startup 사업공고 |
 | 2026-12-28 | [중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002) | 주식회사 킹고스프링 | K-Startup 사업공고 |
 | 2026-12-28 | [[글로벌진출] 82 On Stage: The Road to 82 Startup Week 2027 참가기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179995) | 주식회사 유나이티드코리안파운더스 | K-Startup 사업공고 |
 | 2026-12-28 | [2027. 야탑유스센터 청년성장지원『이룸』카페 초기창업팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991) | 야탑유스센터 | K-Startup 사업공고 |
+| 2026-12-28 | [[소담스퀘어 당산] 트렌드 코리아 2027 공동 저자 초청 소상공인 무료 온라인 특강](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180024) | (주)오픈놀 | K-Startup 사업공고 |
 | 2026-12-29 | [「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000) | 창업진흥원장 | K-Startup 사업공고 |
 | 2026-12-29 | [CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179994) | The Bridge Circle (TBC) | K-Startup 사업공고 |
 | 2026-12-29 | [동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910) | 동국대학교 창업보육센터 | K-Startup 사업공고 |
@@ -33,21 +31,23 @@ _자동 갱신: 2026-12-23 (KST)_
 | 2026-12-31 | [창업-BuS in 세종, 수요투자 라운드 참여기업 모집](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10434&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 | 2026-12-31 | [대국민 창업 오디션「모두의 창업」](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10358&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 | 2026-12-31 | [세종 스타트업 원스톱 지원센터] 2025년 12월 창업 상담 예약 신청 안내](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10228&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
+| 2026-12-31 | [[2026-003호] 2026년도 세종테크노파크 본관동 입주기업 상시모집 공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1928) | 세종테크노파크 | 세종테크노파크 사업공고 |
+| 2026-12-31 | [2026년 세종RISE센터 분야별 전문가 모집 공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1936) | (재)세종테크노파크 세종RISE센터 | 세종테크노파크 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-22 | [AI가 판단하고 디지털 트윈으로 검증하는 자율공장…엠아이큐브솔루션, 중기부 스마트제조기술 전문기업 선정](https://www.venturesquare.net/1139523/) | 벤처스퀘어 |
-| 2026-12-22 | [위플로, 미 육군 정찰 드론 ‘블랙위도우’에 AI 진단 기술 적용 추진…美 레드캣과 협력](https://www.venturesquare.net/1139522/) | 벤처스퀘어 |
-| 2026-12-22 | [[VS 기획] 사람을 연결하는 것만으로 충분할까…미리 보는 2027년 ‘만남과 관계’ 비즈니스의 방향](https://www.venturesquare.net/1139431/) | 벤처스퀘어 |
-| 2026-12-22 | [화이트스캔, 12시간 뒤 도시 인구 내다보는 ‘WhiteOS’로 CES 2027 혁신상](https://www.venturesquare.net/1139525/) | 벤처스퀘어 |
-| 2026-12-22 | [AI에 맡긴 퇴직연금 3분의 1은 ‘핀트’가 운용…디셈버앤컴퍼니, IRP 가입금액 1년 새 84% 증가](https://www.venturesquare.net/1139529/) | 벤처스퀘어 |
-| 2026-12-22 | [손끝으로 동화를 읽는 아이들…kt 밀리의서재, 임직원이 만든 점자동화책 기증](https://www.venturesquare.net/1139540/) | 벤처스퀘어 |
-| 2026-12-22 | [집주인 동의 없이 월세도 카드로 낸다…다방, 주거비 결제 시장 공략](https://www.venturesquare.net/1139549/) | 벤처스퀘어 |
-| 2026-12-22 | [워터베이션, ‘큐에어워셔’로 프리 A 브릿지 투자 유치](https://www.venturesquare.net/1139545/) | 벤처스퀘어 |
-| 2026-12-22 | [직원 85.6%가 AI 상시 활용하는데 기업은?…인핸스, 개인과 조직의 AI 전환 격차 분석](https://www.venturesquare.net/1139572/) | 벤처스퀘어 |
-| 2026-12-22 | [번호판 찍으면 접수하고 AI가 정비 내역 작성…데이티움 ‘카호스’, 회원 정비소 2만 곳 육박](https://www.venturesquare.net/1139574/) | 벤처스퀘어 |
+| 2026-12-24 | [피부 데이터 550만 건 확보한 룰루랩, AI 사업 확장에 내년 임직원 50% 이상 증가 전망](https://www.venturesquare.net/1139830/) | 벤처스퀘어 |
+| 2026-12-24 | [일본 치킨집 튀김 부스러기가 항공유 원료로…그린다, 현지 식품기업 거산과 맞손](https://www.venturesquare.net/1139832/) | 벤처스퀘어 |
+| 2026-12-24 | [12년 포병 장교 경험으로 방산 AI 창업…뉴타입인더스트리즈, 프리A 투자 유치](https://www.venturesquare.net/1139844/) | 벤처스퀘어 |
+| 2026-12-24 | [꽃잎 접시에 1억원, 슈톨렌에 4,400만원…와디즈 ‘기프트위크’ 3주 만에 35억원 펀딩](https://www.venturesquare.net/1139846/) | 벤처스퀘어 |
+| 2026-12-24 | [더인벤션랩 추천 기업 18개사 팁스 선정…절반은 부산, 61%는 버티컬 AI 기업](https://www.venturesquare.net/1139861/) | 벤처스퀘어 |
+| 2026-12-24 | [이노비즈 기업인들이 산타로…학대피해아동 20명에게 성탄 선물 전달](https://www.venturesquare.net/1139865/) | 벤처스퀘어 |
+| 2026-12-24 | [개발자 채용 줄고 ‘1인 사업부’ 등장할까…KOSA, IT기업 대표 4인이 그린 AI 시대 인재상](https://www.venturesquare.net/1139885/) | 벤처스퀘어 |
+| 2026-12-24 | [하루 식사 2.06회로 5년 내 최저…오픈서베이가 꼽은 2027년 푸드 트렌드는 ‘영양’](https://www.venturesquare.net/1139884/) | 벤처스퀘어 |
+| 2026-12-24 | [루닛, MSCI ESG 평가 ‘CCC’에서 ‘AA’로…1년 만에 다섯 단계 상승](https://www.venturesquare.net/1139892/) | 벤처스퀘어 |
+| 2026-12-24 | [굴착기 내리고 돌릴 때 버려지는 에너지 다시 쓴다…레디로버스트머신, 연료 최대 31.5% 절감](https://www.venturesquare.net/1139897/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
