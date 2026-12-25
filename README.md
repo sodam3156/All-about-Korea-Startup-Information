@@ -7,14 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-24 (KST)_
+_자동 갱신: 2026-12-25 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-24 | [2027 첨단산업 스케일업 참여 희망기업 수요조사](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179947) | 의정부시 | K-Startup 사업공고 |
-| 2026-12-24 | [호서대학교 서울창업보육센터 신규입주모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022) | 호서대학교 서울창업보육센터 | K-Startup 사업공고 |
 | 2026-12-27 | [2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935) | 국립대학법인 인천대학교 | K-Startup 사업공고 |
 | 2026-12-27 | [[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017) | 서울시립대학교 창업지원단(캠퍼스타운) | K-Startup 사업공고 |
 | 2026-12-28 | [2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887) | 중소벤처기업부 장관 | K-Startup 사업공고 |
@@ -28,16 +26,21 @@ _자동 갱신: 2026-12-24 (KST)_
 | 2026-12-29 | [동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910) | 동국대학교 창업보육센터 | K-Startup 사업공고 |
 | 2026-12-30 | [[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984) | 한국전자정보통신산업진흥회 | K-Startup 사업공고 |
 | 2026-12-30 | [동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997) | 동작구청 | K-Startup 사업공고 |
+| 2026-12-30 | [「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027) | 한국생산성본부 | K-Startup 사업공고 |
 | 2026-12-31 | [창업-BuS in 세종, 수요투자 라운드 참여기업 모집](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10434&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 | 2026-12-31 | [대국민 창업 오디션「모두의 창업」](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10358&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 | 2026-12-31 | [세종 스타트업 원스톱 지원센터] 2025년 12월 창업 상담 예약 신청 안내](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10228&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 | 2026-12-31 | [[2026-003호] 2026년도 세종테크노파크 본관동 입주기업 상시모집 공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1928) | 세종테크노파크 | 세종테크노파크 사업공고 |
 | 2026-12-31 | [2026년 세종RISE센터 분야별 전문가 모집 공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1936) | (재)세종테크노파크 세종RISE센터 | 세종테크노파크 사업공고 |
+| 2026-12-31 | [[2026-020호] 2026년 기술닥터제 지원사업 참여기업 모집공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1942) | (재)세종테크노파크 | 세종테크노파크 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
+| 2026-12-24 | [[VS 기획] 집 한 채의 월세부터 타일 한 장의 가격까지… AI가 다시 계산하는 공간의 경제학](https://www.venturesquare.net/1139511/) | 벤처스퀘어 |
+| 2026-12-24 | [20대 개발자 두 명의 도전…바이브릭, 국제 AI 대회 결선 21일 만에 ‘트윈더브’ 상용화](https://www.venturesquare.net/1140122/) | 벤처스퀘어 |
+| 2026-12-25 | [[2026 연말특집] 성장률 3.9%를 내다본 정부, 혁신기업에 거는 기대는… 2027년 경제정책방향으로 읽는 스타트업의 기회](https://www.venturesquare.net/1140006/) | 벤처스퀘어 |
 | 2026-12-24 | [피부 데이터 550만 건 확보한 룰루랩, AI 사업 확장에 내년 임직원 50% 이상 증가 전망](https://www.venturesquare.net/1139830/) | 벤처스퀘어 |
 | 2026-12-24 | [일본 치킨집 튀김 부스러기가 항공유 원료로…그린다, 현지 식품기업 거산과 맞손](https://www.venturesquare.net/1139832/) | 벤처스퀘어 |
 | 2026-12-24 | [12년 포병 장교 경험으로 방산 AI 창업…뉴타입인더스트리즈, 프리A 투자 유치](https://www.venturesquare.net/1139844/) | 벤처스퀘어 |
@@ -45,9 +48,6 @@ _자동 갱신: 2026-12-24 (KST)_
 | 2026-12-24 | [더인벤션랩 추천 기업 18개사 팁스 선정…절반은 부산, 61%는 버티컬 AI 기업](https://www.venturesquare.net/1139861/) | 벤처스퀘어 |
 | 2026-12-24 | [이노비즈 기업인들이 산타로…학대피해아동 20명에게 성탄 선물 전달](https://www.venturesquare.net/1139865/) | 벤처스퀘어 |
 | 2026-12-24 | [개발자 채용 줄고 ‘1인 사업부’ 등장할까…KOSA, IT기업 대표 4인이 그린 AI 시대 인재상](https://www.venturesquare.net/1139885/) | 벤처스퀘어 |
-| 2026-12-24 | [하루 식사 2.06회로 5년 내 최저…오픈서베이가 꼽은 2027년 푸드 트렌드는 ‘영양’](https://www.venturesquare.net/1139884/) | 벤처스퀘어 |
-| 2026-12-24 | [루닛, MSCI ESG 평가 ‘CCC’에서 ‘AA’로…1년 만에 다섯 단계 상승](https://www.venturesquare.net/1139892/) | 벤처스퀘어 |
-| 2026-12-24 | [굴착기 내리고 돌릴 때 버려지는 에너지 다시 쓴다…레디로버스트머신, 연료 최대 31.5% 절감](https://www.venturesquare.net/1139897/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
