@@ -7,14 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-27 (KST)_
+_자동 갱신: 2026-12-28 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-27 | [2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935) | 국립대학법인 인천대학교 | K-Startup 사업공고 |
-| 2026-12-27 | [[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017) | 서울시립대학교 창업지원단(캠퍼스타운) | K-Startup 사업공고 |
 | 2026-12-28 | [2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887) | 중소벤처기업부 장관 | K-Startup 사업공고 |
 | 2026-12-28 | [2027년 1월 KICXUP 서울 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179977) | 한국산업단지공단,씨엔티테크 | K-Startup 사업공고 |
 | 2026-12-28 | [중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002) | 주식회사 킹고스프링 | K-Startup 사업공고 |
@@ -33,21 +31,23 @@ _자동 갱신: 2026-12-27 (KST)_
 | 2026-12-31 | [[2026-003호] 2026년도 세종테크노파크 본관동 입주기업 상시모집 공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1928) | 세종테크노파크 | 세종테크노파크 사업공고 |
 | 2026-12-31 | [2026년 세종RISE센터 분야별 전문가 모집 공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1936) | (재)세종테크노파크 세종RISE센터 | 세종테크노파크 사업공고 |
 | 2026-12-31 | [[2026-020호] 2026년 기술닥터제 지원사업 참여기업 모집공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1942) | (재)세종테크노파크 | 세종테크노파크 사업공고 |
+| 2026-12-31 | [[2026-049호] 세종테크밸리 첨단기업 유치 임차료 지원사업 참여기업(임차기업) 모집 수정 공고](https://sjtp.or.kr/bbs/board.php?bo_table=business01&wr_id=1974) | 세종특별자치시 | 세종테크노파크 사업공고 |
+| 2026-12-31 | [한동 알럼나이 파운더스 - 한동대 출신 창업가를 찾습니다!](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178850) | 포항연합기술지주  | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-26 | [[AI 시대 리더의 대화법] 책임감 없는 팀원인가, 책임질 기회를 주지 않은 리더인가](https://www.venturesquare.net/1140143/) | 벤처스퀘어 |
-| 2026-12-27 | [“GPU, 많이보다 잘 쓰는 시대”…매니코어소프트, 냉각으로 AI 인프라 판 바꾼다](https://www.venturesquare.net/1140197/) | 벤처스퀘어 |
-| 2026-12-27 | [[VS 기획] 수출 1조 달러 시대, 모든 산업에 봄이 온 것은 아니다…2027년 한국 수출의 엇갈린 기상도](https://www.venturesquare.net/1140221/) | 벤처스퀘어 |
-| 2026-12-25 | [챗GPT·클로드에 송금 부탁한다…헤일로, AI 에이전트 연동 송금 앱 내년 1월 출시 추진](https://www.venturesquare.net/1140142/) | 벤처스퀘어 |
-| 2026-12-25 | [위밋모빌리티, 백신·의약품 개별 포장까지 온도 추적…AI 물류 운영체제로 사업 확장](https://www.venturesquare.net/1140157/) | 벤처스퀘어 |
-| 2026-12-25 | [발열부터 방전 소리까지 감지…하이크비전, AI 데이터센터 화재 예방 솔루션 공개](https://www.venturesquare.net/1140156/) | 벤처스퀘어 |
-| 2026-12-25 | [“장르 대신 ‘소리 성분’으로 찾는다”…AI 음악 검색 판 바꾸는 케이저 견두헌 대표](https://www.venturesquare.net/1140177/) | 벤처스퀘어 |
-| 2026-12-25 | [“한복에서 발견한 아름다움을 더 넓은 세상으로”… 이지언 하플리 대표가 그리는 다음 10년](https://www.venturesquare.net/1124356/) | 벤처스퀘어 |
-| 2026-12-26 | [[2026 연말특집] 매출보다 이익, 창업부터 출구전략까지…2027년 사장님들의 달라진 생존법](https://www.venturesquare.net/1140147/) | 벤처스퀘어 |
-| 2026-12-24 | [[VS 기획] 집 한 채의 월세부터 타일 한 장의 가격까지… AI가 다시 계산하는 공간의 경제학](https://www.venturesquare.net/1139511/) | 벤처스퀘어 |
+| 2026-12-27 | [AI 에이전트에 어떤 업무를 맡길까…에이블런, 기업 HRD 담당자 대상 실습 교육](https://www.venturesquare.net/1140288/) | 벤처스퀘어 |
+| 2026-12-27 | [“예측 모델, 이제 하나면 된다” 넘즈에이아이, 숫자 AI ‘TFM’으로 승부](https://www.venturesquare.net/1140209/) | 벤처스퀘어 |
+| 2026-12-28 | [코스모로보틱스, 영유아 보행 재활로봇 ‘밤비니 키즈’ 국내 장애인복지관 첫 공급](https://www.venturesquare.net/1140289/) | 벤처스퀘어 |
+| 2026-12-28 | [얼굴 영상과 손의 생체신호로 건강정보 분석…카르나AI, CES 2027서 ‘헬스뷰어’ 공개](https://www.venturesquare.net/1140318/) | 벤처스퀘어 |
+| 2026-12-28 | [메멘토AI, ‘클릭AI’로 사명 변경…스마트폰 직접 조작하는 AI 에이전트 사업 강화](https://www.venturesquare.net/1140326/) | 벤처스퀘어 |
+| 2026-12-28 | [드론 핵심 부품 국산화 나선 본에이아이, 국내 7개사와 인도태평양 공급망 구축 추진](https://www.venturesquare.net/1140328/) | 벤처스퀘어 |
+| 2026-12-28 | [조준희 KOSA 회장, 한국공학한림원 정회원 선정…AI 산업 육성과 민관 협력 주도](https://www.venturesquare.net/1140339/) | 벤처스퀘어 |
+| 2026-12-28 | [비행기에서도 전자책·웹툰 즐긴다…kt 밀리의서재, 진에어와 손잡고 구독 시장 확대](https://www.venturesquare.net/1140347/) | 벤처스퀘어 |
+| 2026-12-28 | [더파운더즈, 결식우려아동에 아누아 화장품 13만여 개 기부…연간 29억원 규모](https://www.venturesquare.net/1140350/) | 벤처스퀘어 |
+| 2026-12-28 | [살아보니 원룸은 ‘주차’, 아파트는 ‘층간소음’…집품 실거주 후기 조회수 2.5배 증가](https://www.venturesquare.net/1140361/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
