@@ -7,15 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-29 (KST)_
+_자동 갱신: 2026-12-30 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-29 | [「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000) | 창업진흥원장 | K-Startup 사업공고 |
-| 2026-12-29 | [CES 2027 실전 웨비나 | 부스 미팅을 다음 미팅으로](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179994) | The Bridge Circle (TBC) | K-Startup 사업공고 |
-| 2026-12-29 | [동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910) | 동국대학교 창업보육센터 | K-Startup 사업공고 |
 | 2026-12-30 | [[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984) | 한국전자정보통신산업진흥회 | K-Startup 사업공고 |
 | 2026-12-30 | [동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997) | 동작구청 | K-Startup 사업공고 |
 | 2026-12-30 | [「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027) | 한국생산성본부 | K-Startup 사업공고 |
@@ -33,21 +30,24 @@ _자동 갱신: 2026-12-29 (KST)_
 | 2026-12-31 | [2026년 WEROUND 공유형 공간 신규 입주기업 상시 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179115) | 서강대학교 판교캠퍼스사업단 | K-Startup 사업공고 |
 | 2026-12-31 | [[와이앤아처] 대기업·공공기관 판로 연계 「BAN」 발표기업 상시 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179258) | 와이앤아처 주식회사 | K-Startup 사업공고 |
 | 2026-12-31 | [글로벌 행사 운영 지원을 위한「아네스노트」컨퍼런스·강의 통역 이용권 지원(11월)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179618) | 주식회사 팀제로코드 | K-Startup 사업공고 |
+| 2026-12-31 | [2026 대덕특구 딥테크 혁신성장 플랫폼(전략기술 발굴 및 매칭) (11/1 ~ 12/31)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179675) | 연구개발특구진흥재단 | K-Startup 사업공고 |
+| 2026-12-31 | [2026년 청주미래누리터(공공지식산업센터) 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179704) | (사)한국산업진흥협회 | K-Startup 사업공고 |
+| 2026-12-31 | [[안양대학교 창업보육센터] 2026년 하반기 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179866) | 안양대학교 창업보육센터 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-29 | [중고차 고르는 기준, 가격에서 유지비·사후관리까지…리본카, 올해 시장 키워드 ‘LIFE’ 선정](https://www.venturesquare.net/1140611/) | 벤처스퀘어 |
-| 2026-12-29 | [리멤버 자회사 이안손앤컴퍼니, ‘가족친화인증’ 획득…출산·육아 지원 강화](https://www.venturesquare.net/1140610/) | 벤처스퀘어 |
-| 2026-12-29 | [액티메디, 운동 자세 분석부터 근력 강화 보조까지…CES 2027서 디지털 헬스케어 기술 공개](https://www.venturesquare.net/1140615/) | 벤처스퀘어 |
-| 2026-12-29 | [얼굴인증으로 탑승동 이동까지…시선AI, 인천공항 스마트패스 12억 원 규모 추가 수주](https://www.venturesquare.net/1140623/) | 벤처스퀘어 |
-| 2026-12-29 | [사람의 손기술부터 업무 노하우까지 AI 데이터로…네이버 D2SF, 스타트업 2곳 투자](https://www.venturesquare.net/1140629/) | 벤처스퀘어 |
-| 2026-12-29 | [나우로보틱스, 인천시장 표창…국산 AI 반도체 기반 산업용 휴머노이드 개발 속도](https://www.venturesquare.net/1140642/) | 벤처스퀘어 |
-| 2026-12-29 | [하이퍼엑셀, 삼성 4나노 AI 반도체 양산 착수…태국 물류센터서 첫 해외 실증](https://www.venturesquare.net/1140648/) | 벤처스퀘어 |
-| 2026-12-29 | [와디즈, AI 도입으로 펀딩 프로젝트 공개 시간 79% 단축…서포터 지지서명 100만 건 돌파](https://www.venturesquare.net/1140655/) | 벤처스퀘어 |
-| 2026-12-29 | [AI는 혼자 쓰고 협업은 어려워…크라우드아카데미, 직장인 70% AI 협업 역량 2.5점 이하](https://www.venturesquare.net/1140661/) | 벤처스퀘어 |
-| 2026-12-29 | [현대차 울산 EV 공장 이어 일본 완성차 시장 진출…클레로보틱스, 3년 새 매출 4배 전망](https://www.venturesquare.net/1140665/) | 벤처스퀘어 |
+| 2026-12-29 | [구글·오오티비, ‘제미나이 캠퍼스’ 팝업 수익금 1억 원 기부…대학생 50명 장학 지원](https://www.venturesquare.net/1140848/) | 벤처스퀘어 |
+| 2026-12-29 | [‘바르는 종합영양제’ 내세운 닥터하이퍼스, 첫 와디즈 펀딩 하루 만에 목표액 10배 돌파](https://www.venturesquare.net/1140851/) | 벤처스퀘어 |
+| 2026-12-29 | [타이디비, 베트남 대학에 AI 브랜드 디자이너 ‘요비’ 공급 추진…현지 시장 진출 발판](https://www.venturesquare.net/1140863/) | 벤처스퀘어 |
+| 2026-12-29 | [[VS 기획] 식품·뷰티부터 소재·인프라까지…할랄 시장의 지평 넓히는 K-스타트업](https://www.venturesquare.net/1140241/) | 벤처스퀘어 |
+| 2026-12-29 | [기업 핵심 업무 맡는 AI 에이전트, 보안은 어떻게…인핸스·서울대 기술 협력](https://www.venturesquare.net/1140879/) | 벤처스퀘어 |
+| 2026-12-29 | [시니어의 경험을 문화예술 콘텐츠로…시놀, 5060 커뮤니티 ‘시놀아트’ 론칭](https://www.venturesquare.net/1140878/) | 벤처스퀘어 |
+| 2026-12-29 | [제주창조경제혁신센터·큐네스티, AI 신약개발·체험형 콘텐츠 스타트업 2곳에 투자](https://www.venturesquare.net/1140883/) | 벤처스퀘어 |
+| 2026-12-29 | [사람의 동작을 로봇이 배운다…‘로스콘 코리아 2027’ 내년 2월 대구서 개최](https://www.venturesquare.net/1140887/) | 벤처스퀘어 |
+| 2026-12-29 | [가격 올리면 고객은 얼마나 이탈할까…달파가 주목한 2027년 AI 화두 ‘행동 예측’](https://www.venturesquare.net/1140896/) | 벤처스퀘어 |
+| 2026-12-29 | [파라메타, 디지털자산 인프라 ‘파라스타’에 양자내성암호 적용…금융권 보안 강화](https://www.venturesquare.net/1140906/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
