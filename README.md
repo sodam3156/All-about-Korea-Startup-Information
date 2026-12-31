@@ -7,15 +7,12 @@ GitHub Actions가 수집→중복제거→상세저장→아래 대시보드 갱
 
 <!-- AUTO:START -->
 
-_자동 갱신: 2026-12-30 (KST)_
+_자동 갱신: 2026-12-31 (KST)_
 
 ## 마감 임박 지원사업
 
 | 마감 | 공고 | 기관 | 출처 |
 |---|---|---|---|
-| 2026-12-30 | [[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984) | 한국전자정보통신산업진흥회 | K-Startup 사업공고 |
-| 2026-12-30 | [동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997) | 동작구청 | K-Startup 사업공고 |
-| 2026-12-30 | [「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027) | 한국생산성본부 | K-Startup 사업공고 |
 | 2026-12-31 | [창업-BuS in 세종, 수요투자 라운드 참여기업 모집](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10434&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 | 2026-12-31 | [대국민 창업 오디션「모두의 창업」](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10358&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
 | 2026-12-31 | [세종 스타트업 원스톱 지원센터] 2025년 12월 창업 상담 예약 신청 안내](https://ccei.creativekorea.or.kr/sejong/service/program_view.do?no=10228&sMenuType=00040001&cntry_nm=sejong) | 세종창조경제혁신센터 지원프로그램 | 세종창조경제혁신센터 지원프로그램 |
@@ -33,21 +30,24 @@ _자동 갱신: 2026-12-30 (KST)_
 | 2026-12-31 | [2026 대덕특구 딥테크 혁신성장 플랫폼(전략기술 발굴 및 매칭) (11/1 ~ 12/31)](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179675) | 연구개발특구진흥재단 | K-Startup 사업공고 |
 | 2026-12-31 | [2026년 청주미래누리터(공공지식산업센터) 입주기업 모집공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179704) | (사)한국산업진흥협회 | K-Startup 사업공고 |
 | 2026-12-31 | [[안양대학교 창업보육센터] 2026년 하반기 신규 입주기업 모집](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179866) | 안양대학교 창업보육센터 | K-Startup 사업공고 |
+| 2026-12-31 | [[강동구 청년해냄센터] 취약분야 상시 컨설팅 12월 참가자 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179853) | 강동구 청년해냄센터 | K-Startup 사업공고 |
+| 2026-12-31 | [2026년「스마트제조창업 팩토리관」입주기업 추가 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179921) | 충북테크노파크 | K-Startup 사업공고 |
+| 2026-12-31 | [2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고](https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179938) | 한라대학교 창업보육센터 | K-Startup 사업공고 |
 
 ## 스타트업 뉴스
 
 | 날짜 | 제목 | 출처 |
 |---|---|---|
-| 2026-12-29 | [구글·오오티비, ‘제미나이 캠퍼스’ 팝업 수익금 1억 원 기부…대학생 50명 장학 지원](https://www.venturesquare.net/1140848/) | 벤처스퀘어 |
-| 2026-12-29 | [‘바르는 종합영양제’ 내세운 닥터하이퍼스, 첫 와디즈 펀딩 하루 만에 목표액 10배 돌파](https://www.venturesquare.net/1140851/) | 벤처스퀘어 |
-| 2026-12-29 | [타이디비, 베트남 대학에 AI 브랜드 디자이너 ‘요비’ 공급 추진…현지 시장 진출 발판](https://www.venturesquare.net/1140863/) | 벤처스퀘어 |
-| 2026-12-29 | [[VS 기획] 식품·뷰티부터 소재·인프라까지…할랄 시장의 지평 넓히는 K-스타트업](https://www.venturesquare.net/1140241/) | 벤처스퀘어 |
-| 2026-12-29 | [기업 핵심 업무 맡는 AI 에이전트, 보안은 어떻게…인핸스·서울대 기술 협력](https://www.venturesquare.net/1140879/) | 벤처스퀘어 |
-| 2026-12-29 | [시니어의 경험을 문화예술 콘텐츠로…시놀, 5060 커뮤니티 ‘시놀아트’ 론칭](https://www.venturesquare.net/1140878/) | 벤처스퀘어 |
-| 2026-12-29 | [제주창조경제혁신센터·큐네스티, AI 신약개발·체험형 콘텐츠 스타트업 2곳에 투자](https://www.venturesquare.net/1140883/) | 벤처스퀘어 |
-| 2026-12-29 | [사람의 동작을 로봇이 배운다…‘로스콘 코리아 2027’ 내년 2월 대구서 개최](https://www.venturesquare.net/1140887/) | 벤처스퀘어 |
-| 2026-12-29 | [가격 올리면 고객은 얼마나 이탈할까…달파가 주목한 2027년 AI 화두 ‘행동 예측’](https://www.venturesquare.net/1140896/) | 벤처스퀘어 |
-| 2026-12-29 | [파라메타, 디지털자산 인프라 ‘파라스타’에 양자내성암호 적용…금융권 보안 강화](https://www.venturesquare.net/1140906/) | 벤처스퀘어 |
+| 2026-12-30 | [팀스파르타, 일본 기업 AI 교육 수주액 8.6배로…내년 제조·SI 대기업 AX 시장 정조준](https://www.venturesquare.net/1141136/) | 벤처스퀘어 |
+| 2026-12-30 | [부스트랩, 비건이펙트서 ‘베라펙트’로 리브랜딩…고효능 스킨케어 시장 공략](https://www.venturesquare.net/1141146/) | 벤처스퀘어 |
+| 2026-12-30 | [땡스카본, AI·위성 기술로 캄보디아 벼농사 메탄 줄인다…10년간 온실가스 129만 톤 감축 목표](https://www.venturesquare.net/1141149/) | 벤처스퀘어 |
+| 2026-12-30 | [백신 연구 기술을 화장품에…백스다임, 피부과학 브랜드 ‘더마다임’ 론칭](https://www.venturesquare.net/1141161/) | 벤처스퀘어 |
+| 2026-12-30 | [초음파로 시술 후에도 조절하는 봉합사…튜너블바이오시스템즈, 프리시드 투자 유치](https://www.venturesquare.net/1141169/) | 벤처스퀘어 |
+| 2026-12-30 | [간판·책 속 글꼴, 사진 한 장으로 찾는다…산돌, AI 폰트 검색 앱 출시](https://www.venturesquare.net/1141177/) | 벤처스퀘어 |
+| 2026-12-30 | [바이셀스탠다드, 60만 개 자산 데이터에 AI 접목…CES 2027서 자산 토큰화 기술 공개](https://www.venturesquare.net/1141176/) | 벤처스퀘어 |
+| 2026-12-30 | [개인 AI가 묻고 기업 AI가 답한다…채널코퍼레이션, ‘모모’로 개인용 AI 시장 진출](https://www.venturesquare.net/1141189/) | 벤처스퀘어 |
+| 2026-12-30 | [“멀쩡한 화장품 원료, 왜 버려야 하죠?”, 윤종원 리본코리아 대표가 개척하는 부진재고 시장](https://www.venturesquare.net/1124015/) | 벤처스퀘어 |
+| 2026-12-30 | [제이앤피메디, AI로 의약품 이상사례·허가사항 자동 대조…약물감시 업무 자동화 확대](https://www.venturesquare.net/1141208/) | 벤처스퀘어 |
 <!-- AUTO:END -->
 
 ## 데이터 구조
